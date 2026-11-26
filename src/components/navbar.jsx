@@ -58,11 +58,9 @@ export default function Navbar() {
             About Us
           </span>
           <ul className={`nav-dropdown-menu${isAboutOpen ? ' nav-dropdown-menu-open' : ''}`}>
-            <li><Link to="/mission" onClick={closeAboutDropdown}>Mission</Link></li>
-            <li><Link to="/goals" onClick={closeAboutDropdown}>Goals</Link></li>
             <li><Link to="/our-story" onClick={closeAboutDropdown}>Our Story</Link></li>
-            <li><Link to="/who-we-are" onClick={closeAboutDropdown}>Who We Are</Link></li>
-            <li><Link to="/volunteers" onClick={closeAboutDropdown}>Our Volunteers</Link></li>
+            <li><Link to="/mission" onClick={closeAboutDropdown}>Mission &amp; Goals</Link></li>
+            <li><Link to="/our-people" onClick={closeAboutDropdown}>Our People</Link></li>
           </ul>
         </li>
         <li><Link to="/new-beginning">Programs</Link></li>

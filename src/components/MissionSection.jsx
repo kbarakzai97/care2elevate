@@ -1,7 +1,5 @@
 import friendsTalkingImage from '../assets/islamic-women-friends-talking-having-fun.webp'
 import './mission-section.css'
-import ContactCtaSection from './ContactCtaSection'
-import { BOOK_CALL_PATH, PROGRAMS_PATH } from '../constants/links'
 
 const pillars = [
   {
@@ -54,7 +52,7 @@ function CheckIcon() {
 
 export default function MissionSection({
   id = 'mission',
-  title = 'Mission'
+  title = 'Mission & Goals'
 }) {
   return (
     <section id={id} className="mission-section">
@@ -246,16 +244,6 @@ export default function MissionSection({
         </div>
       </div>
 
-      <ContactCtaSection
-        headingId="mission-cta-title"
-        title="Take the Next Step"
-        description="Discover the program built on this mission, or talk with our team about where you are right now."
-        actions={[
-          { label: 'Explore Our Programs', to: PROGRAMS_PATH },
-          { label: 'Book a Call', to: BOOK_CALL_PATH, variant: 'outline' }
-        ]}
-        reveal={false}
-      />
 
     </section>
   )

@@ -1,7 +1,5 @@
 import aziRosliImage from '../assets/azi rosli.jpeg'
 import './volunteers-section.css'
-import ContactCtaSection from './ContactCtaSection'
-import { DONATE_URL, VOLUNTEER_PATH } from '../constants/links'
 
 const volunteers = [
   {
@@ -17,11 +15,11 @@ const volunteers = [
 
 export default function VolunteersSection({ id = 'volunteers' }) {
   return (
-    <main id={id} className="vol-page">
+    <section id={id} className="vol-page" aria-labelledby={`${id}-title`}>
 
       {/* Page title + gratitude intro */}
       <div className="vol-thanks">
-        <h1 className="vol-hero-title">Our Volunteers</h1>
+        <h2 id={`${id}-title`} className="vol-hero-title">Our Volunteers</h2>
         <span className="vol-thanks-eyebrow">With deep gratitude</span>
         <h2 className="vol-thanks-heading">Care2Elevate exists because of people like you.</h2>
         <p className="vol-thanks-text">Our volunteers show up with compassion, patience, and purpose. They give their time so that others don't have to heal alone. Every message answered, every session held, every resource shared — it starts with them.</p>
@@ -51,17 +49,7 @@ export default function VolunteersSection({ id = 'volunteers' }) {
         </div>
       </div>
 
-      <ContactCtaSection
-        headingId="volunteers-cta-title"
-        title="Want to Give Back?"
-        description="Share your time with our community, or support the mission that makes this work possible."
-        actions={[
-          { label: 'Volunteer With Us', to: VOLUNTEER_PATH },
-          { label: 'Support Our Mission', to: DONATE_URL, variant: 'outline' }
-        ]}
-        reveal={false}
-      />
 
-    </main>
+    </section>
   )
 }

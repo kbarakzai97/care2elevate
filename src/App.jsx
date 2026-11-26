@@ -1,4 +1,4 @@
-﻿import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { lazy, Suspense, useEffect } from 'react'
 import './App.css'
 import Navbar from './components/navbar'
@@ -22,12 +22,10 @@ import VideoSection from './components/VideoSection'
 const ContactUs = lazy(() => import('./components/ContactUs'))
 const NewBeginningPage = lazy(() => import('./components/NewBeginningPage'))
 const OurStorySection = lazy(() => import('./components/OurStorySection'))
-const MissionSection = lazy(() => import('./components/MissionSection'))
-const BoardOfAdvisorsSection = lazy(() => import('./components/BoardOfAdvisorsSection'))
+const MissionGoalsPage = lazy(() => import('./components/MissionGoalsPage'))
+const OurPeoplePage = lazy(() => import('./components/OurPeoplePage'))
 const ResourcesSection = lazy(() => import('./components/ResourcesSection'))
 const ActivitiesSection = lazy(() => import('./components/ActivitiesSection'))
-const GoalsSection = lazy(() => import('./components/GoalsSection'))
-const VolunteersSection = lazy(() => import('./components/VolunteersSection'))
 const QuranStudiesPage = lazy(() => import('./components/QuranStudiesPage'))
 
 function useScrollReveal() {
@@ -71,13 +69,16 @@ function App() {
           <Route path="/" element={<HomePage />} />
           <Route path="/resources" element={<ResourcesSection />} />
           <Route path="/our-story" element={<OurStorySection />} />
-          <Route path="/mission" element={<MissionSection />} />
-          <Route path="/who-we-are" element={<BoardOfAdvisorsSection />} />
-          <Route path="/board" element={<BoardOfAdvisorsSection />} />
+          {/* About Us: Our Story, Mission & Goals, Our People */}
+          <Route path="/mission" element={<MissionGoalsPage />} />
+          <Route path="/our-people" element={<OurPeoplePage />} />
+          {/* Old About Us pages now live inside the merged pages */}
+          <Route path="/goals" element={<Navigate to="/mission#goals" replace />} />
+          <Route path="/who-we-are" element={<Navigate to="/our-people" replace />} />
+          <Route path="/board" element={<Navigate to="/our-people" replace />} />
+          <Route path="/volunteers" element={<Navigate to="/our-people#volunteers" replace />} />
           <Route path="/activities" element={<ActivitiesSection />} />
           <Route path="/quran-studies" element={<QuranStudiesPage />} />
-          <Route path="/volunteers" element={<VolunteersSection />} />
-          <Route path="/goals" element={<GoalsSection />} />
           <Route path="/new-beginning" element={<NewBeginningPage />} />
           <Route path="/contact" element={<ContactUs />} />
           <Route path="*" element={<HomePage />} />
