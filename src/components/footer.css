@@ -43,7 +43,7 @@
 
 .footer-list a:hover,
 .footer-list a:focus-visible {
-	color: #48776C;
+	color: #3E766E;
 	text-decoration: underline;
 	text-underline-offset: 3px;
 }
@@ -57,7 +57,7 @@
 	margin: 0 auto;
 	padding: 14px clamp(24px, 6vw, 88px) 18px;
 	border-top: 1px solid rgba(214, 98, 82, 0.2);
-	color: #48776C;
+	color: #3E766E;
 	font-size: 0.8rem;
 	text-align: center;
 }

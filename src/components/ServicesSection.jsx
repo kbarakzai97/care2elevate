@@ -86,7 +86,7 @@ export default function ServicesSection({
             <div className="service-icon-wrap">
               {/* Graduation cap drawn to match the circular icons above */}
               <svg viewBox="0 0 80 80" aria-hidden="true">
-                <circle cx="40" cy="40" r="40" fill="#5b7d74" />
+                <circle cx="40" cy="40" r="40" fill="#3E766E" />
                 <g fill="none" stroke="#f6f1ea" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M16 34l24-12 24 12-24 12z" />
                   <path d="M26 39v11c8 7 20 7 28 0V39" />
@@ -104,7 +104,7 @@ export default function ServicesSection({
             <div className="service-icon-wrap">
               {/* Person with a check mark */}
               <svg viewBox="0 0 80 80" aria-hidden="true">
-                <circle cx="40" cy="40" r="40" fill="#5b7d74" />
+                <circle cx="40" cy="40" r="40" fill="#3E766E" />
                 <g fill="none" stroke="#f6f1ea" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                   <circle cx="34" cy="30" r="8" />
                   <path d="M20 56v-3a10 10 0 0 1 10-10h8a10 10 0 0 1 10 10v3" />
@@ -122,7 +122,7 @@ export default function ServicesSection({
             <div className="service-icon-wrap">
               {/* Open book */}
               <svg viewBox="0 0 80 80" aria-hidden="true">
-                <circle cx="40" cy="40" r="40" fill="#5b7d74" />
+                <circle cx="40" cy="40" r="40" fill="#3E766E" />
                 <g fill="none" stroke="#f6f1ea" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M18 26h12a10 10 0 0 1 10 10v22a7 7 0 0 0-7-7H18z" />
                   <path d="M62 26H50a10 10 0 0 0-10 10v22a7 7 0 0 1 7-7h15z" />

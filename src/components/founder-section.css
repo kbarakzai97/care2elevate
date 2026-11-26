@@ -23,7 +23,7 @@
 	width: calc(100% - 24px);
 	aspect-ratio: 1 / 1;
 	border-radius: 50%;
-	background: #315f56;
+	background: #3E766E;
 }
 
 .founder-media img {
@@ -46,7 +46,7 @@
 
 .founder-title {
 	margin: 0 0 6px;
-	color: #315f56;
+	color: #3E766E;
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(2rem, 3.6vw, 2.6rem);
 	font-weight: 400;

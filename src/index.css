@@ -10,6 +10,20 @@ html, body {
 
 html {
   scroll-behavior: smooth;
+  /* Keep in-page anchor targets clear of the sticky header */
+  scroll-padding-top: 120px;
+}
+
+@media (max-width: 900px) {
+  html {
+    scroll-padding-top: 100px;
+  }
+}
+
+@media (max-width: 600px) {
+  html {
+    scroll-padding-top: 86px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

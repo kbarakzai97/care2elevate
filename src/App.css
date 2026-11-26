@@ -265,7 +265,7 @@
 
 .resources-heading h2 {
 	margin: 0 0 12px;
-	color: #315f56;
+	color: #3E766E;
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(1.8rem, 3vw, 2.5rem);
 	font-weight: 400;
@@ -294,7 +294,7 @@
 	flex-direction: column;
 	align-items: flex-start;
 	padding: 22px;
-	border: 1px solid rgba(49, 95, 86, 0.18);
+	border: 1px solid rgba(62, 118, 110, 0.18);
 	border-top: 4px solid var(--resource-accent);
 	background: #ffffff;
 	color: #20231f;
@@ -330,7 +330,7 @@
 
 .resource-link-card h3 {
 	margin: 13px 0 8px;
-	color: #315f56;
+	color: #3E766E;
 	font-family: 'Capriola', sans-serif;
 	font-size: 1.08rem;
 	line-height: 1.35;
