@@ -43,15 +43,6 @@
 	flex-shrink: 0;
 }
 
-.wa-fab-label {
-	font-family: 'Source Sans 3', sans-serif;
-	font-size: .9rem;
-	font-weight: 700;
-	color: #ffffff;
-	white-space: nowrap;
-	letter-spacing: .01em;
-}
-
 @keyframes wa-entrance {
 	from {
 		opacity: 0;

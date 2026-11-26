@@ -7,15 +7,6 @@
 	align-items: start;
 }
 
-.ps-eyebrow {
-	margin: 0 0 14px;
-	font-size: 0.75rem;
-	font-weight: 700;
-	letter-spacing: 0.1em;
-	text-transform: uppercase;
-	color: #D66252;
-}
-
 .ps-heading {
 	margin: 0 0 16px;
 	font-family: 'Capriola', sans-serif;

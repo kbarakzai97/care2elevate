@@ -149,17 +149,6 @@
 	white-space: nowrap;
 }
 
-.act-instructor {
-	margin: 0;
-	font-size: 0.85rem;
-	font-style: italic;
-	line-height: 1.55;
-	color: #444445;
-	opacity: 0.7;
-	padding-left: 12px;
-	border-left: 2px solid #E8AC4F;
-}
-
 .act-btn-primary {
 	display: inline-flex;
 	align-items: center;

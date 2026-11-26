@@ -39,16 +39,6 @@
     text-decoration: none;
 }
 
-.logo-icon-container {
-  width: 15px;
-  height: 15px;
-  overflow: hidden;
-  border-radius: 50%; /* Cuts off rectangular corners into a clean profile shape */
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
 .nav-links {
     list-style: none;
     margin: 0;
@@ -66,14 +56,6 @@
     text-decoration: none;
     color: inherit;
 }
-
-.nav-actions {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin: 0 24px 0 auto;
-}
-
 
 .nav-links > li > a:hover,
 .nav-links > li > a:focus-visible,
@@ -205,7 +187,6 @@
         padding: 8px 10px;
     }
 }
-
 
 /* ── Mobile hamburger menu ─────────────────────────────────────── */
 .nav-hamburger {
