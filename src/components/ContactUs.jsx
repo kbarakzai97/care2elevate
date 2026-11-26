@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import contactImage from '../assets/contact-headset-background.webp'
 import './contact-us.css'
 
@@ -11,7 +12,9 @@ export default function ContactUs() {
   const [firstName, setFirstName] = useState('')
   const [lastName, setLastName] = useState('')
   const [email, setEmail] = useState('')
-  const [subject, setSubject] = useState('')
+  // Buttons like "Book a Call" link here with ?subject= to pre-fill the form
+  const [searchParams] = useSearchParams()
+  const [subject, setSubject] = useState(() => (searchParams.get('subject') || '').slice(0, 50))
   const [message, setMessage] = useState('')
   const [status, setStatus] = useState('idle')
 

@@ -1,4 +1,6 @@
 import whyImage from '../assets/woman-hijab-laptop-home.webp'
+import CtaLink from './CtaLink'
+import { REGISTER_URL } from '../constants/links'
 import './why-choose-us-section.css'
 
 const defaultPoints = [
@@ -64,6 +66,9 @@ export default function WhyChooseUsSection({
             </div>
           ))}
         </dl>
+        <CtaLink className="home-cta why-choose-us-cta" to={REGISTER_URL}>
+          Join a Program
+        </CtaLink>
       </div>
     </section>
   )

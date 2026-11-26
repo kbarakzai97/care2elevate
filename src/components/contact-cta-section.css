@@ -46,10 +46,37 @@
 	border-color: #3E766E;
 }
 
+.contact-cta-actions {
+	display: flex;
+	flex: none;
+	flex-wrap: wrap;
+	gap: 12px;
+}
+
+.contact-cta-button-outline {
+	background: transparent;
+	color: #3E766E;
+	border-color: #3E766E;
+}
+
+.contact-cta-button-outline:hover,
+.contact-cta-button-outline:focus-visible {
+	background: #3E766E;
+	color: #ffffff;
+}
+
 @media (max-width: 760px) {
 	.contact-cta-inner {
 		flex-direction: column;
 		align-items: flex-start;
 		gap: 24px;
+	}
+
+	.contact-cta-actions {
+		width: 100%;
+	}
+
+	.contact-cta-button {
+		flex: 1 1 160px;
 	}
 }

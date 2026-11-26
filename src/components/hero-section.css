@@ -124,3 +124,28 @@
 		object-position: center;
 	}
 }
+
+/* ── Hero actions: primary + secondary CTA ── */
+.home-hero-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-top: 26px;
+}
+
+.home-hero-actions .home-hero-cta {
+	margin-top: 0;
+}
+
+.home-hero-cta-outline {
+	background: transparent;
+	color: #ffffff;
+	border-color: #ffffff;
+}
+
+.home-hero-cta-outline:hover,
+.home-hero-cta-outline:focus-visible {
+	background: #ffffff;
+	color: #3E766E;
+	border-color: #ffffff;
+}

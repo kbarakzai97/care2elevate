@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+import { ABOUT_WORK_PATH } from '../constants/links'
 import './problem-statement.css'
 
 const challenges = [
@@ -37,6 +39,12 @@ export default function ProblemStatement() {
         emotional distress, spiritual disconnection, and dysfunctional
         relationship cycles. Care2Elevate was built to change that.
       </p>
+
+      <div className="ps-cta">
+        <Link className="home-cta home-cta-primary" to={ABOUT_WORK_PATH}>
+          Learn More About Our Work
+        </Link>
+      </div>
     </section>
   )
 }

@@ -201,3 +201,20 @@
 		row-gap: 32px;
 	}
 }
+
+/* Sits above the decorative circles in the panel */
+.why-choose-us-cta {
+	position: relative;
+	z-index: 1;
+	align-self: flex-start;
+	margin-top: 32px;
+	background: #ffffff;
+	color: #3E766E;
+}
+
+.why-choose-us-cta:hover,
+.why-choose-us-cta:focus-visible {
+	background: transparent;
+	color: #ffffff;
+	border-color: #ffffff;
+}

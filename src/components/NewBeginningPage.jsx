@@ -1,5 +1,8 @@
 import familyImage from '../assets/women-wearing-hijab-having-good-time.webp'
+import { Link } from 'react-router-dom'
 import HealingJourneySection from './HealingJourneySection'
+import ContactCtaSection from './ContactCtaSection'
+import { BOOK_CALL_PATH, DONATE_URL, REGISTER_URL } from '../constants/links'
 import './new-beginning-page.css'
 
 const focusPoints = [
@@ -63,14 +66,19 @@ export default function NewBeginningPage() {
               </li>
             ))}
           </ul>
-          <a
-            href="https://docs.google.com/forms/d/e/1FAIpQLSexLrwpVzr6-FAT37n1CCyYnFZf502SDDkeTNAgXqz0FgRKHA/viewform"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="nb-register-btn"
-          >
-            Register Now →
-          </a>
+          <div className="nb-featured-actions">
+            <a
+              href={REGISTER_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="nb-register-btn"
+            >
+              Register Now →
+            </a>
+            <Link className="nb-call-link" to={BOOK_CALL_PATH}>
+              Have questions? Book a Call
+            </Link>
+          </div>
         </div>
       </article>
 
@@ -92,6 +100,17 @@ export default function NewBeginningPage() {
         </div>
         <img className="nb-portrait" src={familyImage} alt="Women wearing hijab smiling and enjoying time together" loading="lazy" />
       </section>
+
+      <ContactCtaSection
+        headingId="programs-cta-title"
+        title="Ready to Join the Next Circle?"
+        description="Save your place in the 6-week program, or help another sister take hers."
+        actions={[
+          { label: 'Join a Program', to: REGISTER_URL },
+          { label: 'Support Our Mission', to: DONATE_URL, variant: 'outline' }
+        ]}
+        reveal={false}
+      />
 
     </main>
   )

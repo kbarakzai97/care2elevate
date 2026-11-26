@@ -1,4 +1,6 @@
 import './goals-section.css'
+import ContactCtaSection from './ContactCtaSection'
+import { DONATE_URL, PROGRAMS_PATH } from '../constants/links'
 
 const coreGoals = [
   {
@@ -90,6 +92,17 @@ export default function GoalsSection({ id = 'goals' }) {
           ))}
         </div>
       </div>
+
+      <ContactCtaSection
+        headingId="goals-cta-title"
+        title="Help Us Reach These Goals"
+        description="Every gift helps us expand faith-centered healing to more women and communities."
+        actions={[
+          { label: 'Support Our Mission', to: DONATE_URL },
+          { label: 'Explore Our Programs', to: PROGRAMS_PATH, variant: 'outline' }
+        ]}
+        reveal={false}
+      />
 
     </main>
   )

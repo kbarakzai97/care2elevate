@@ -1,4 +1,4 @@
-﻿import { useRef } from 'react'
+import { useRef } from 'react'
 import recoveryIcon from '../assets/sixweekrecovery.jpg'
 import coachingIcon from '../assets/oneononecoaching.jpg'
 import recoveryPhoto from '../assets/front-view-islamic-family-home.webp'
@@ -7,6 +7,7 @@ import workshopsPhoto from '../assets/programs.webp'
 import professionalsPhoto from '../assets/happy-smiling-muslim-islamic-woman-hijab-businesswoman-recruit-client-handshake-shake-arms-female.jpg'
 import curriculumPhoto from '../assets/curriculum-development.webp'
 import { Link } from 'react-router-dom'
+import { BOOK_CALL_PATH, PROGRAMS_PATH } from '../constants/links'
 import './services-section.css'
 
 export default function ServicesSection({
@@ -79,6 +80,9 @@ export default function ServicesSection({
           </div>
           <h3 className="service-title">{coachingTitle}</h3>
           <p className="service-text">{coachingText}</p>
+          <Link className="program-link" to={BOOK_CALL_PATH}>
+            Book a Call <span aria-hidden="true">{'→'}</span>
+          </Link>
         </article>
         <article className="service-card">
           <div className="service-media">
@@ -97,6 +101,9 @@ export default function ServicesSection({
           </div>
           <h3 className="service-title">{workshopsTitle}</h3>
           <p className="service-text">{workshopsText}</p>
+          <Link className="program-link" to={PROGRAMS_PATH}>
+            Explore Our Programs <span aria-hidden="true">{'→'}</span>
+          </Link>
         </article>
         <article className="service-card">
           <div className="service-media">

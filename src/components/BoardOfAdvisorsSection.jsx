@@ -4,6 +4,8 @@ import mariamAzimiImage from '../assets/mariam.png'
 import basemHassanImage from '../assets/bassemhassan.png'
 import emanKaskasImage from '../assets/eman.png'
 import './board-of-advisors-section.css'
+import ContactCtaSection from './ContactCtaSection'
+import { ABOUT_WORK_PATH, BOOK_CALL_PATH } from '../constants/links'
 
 const founder = {
   key: 'mariam-azimi',
@@ -218,6 +220,17 @@ export default function BoardOfAdvisorsSection({ id = 'board-of-advisors' }) {
           </div>
         )}
       </dialog>
+
+      <ContactCtaSection
+        headingId="who-we-are-cta-title"
+        title="Talk With Our Team"
+        description="Have a question about our programs or how we can support you? Book a call with us."
+        actions={[
+          { label: 'Book a Call', to: BOOK_CALL_PATH },
+          { label: 'Learn More About Our Work', to: ABOUT_WORK_PATH, variant: 'outline' }
+        ]}
+        reveal={false}
+      />
 
     </main>
   )

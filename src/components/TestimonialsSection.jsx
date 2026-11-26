@@ -1,4 +1,6 @@
 import { useEffect, useState } from 'react'
+import CtaLink from './CtaLink'
+import { DONATE_URL } from '../constants/links'
 import './testimonials-section.css'
 
 const defaultTestimonials = [
@@ -115,6 +117,14 @@ export default function TestimonialsSection({
         >
           &#8250;
         </button>
+      </div>
+      <div className="testimonials-cta">
+        <p className="testimonials-cta-text">
+          Stories like these are why we do this work. Help more sisters find support.
+        </p>
+        <CtaLink className="home-cta home-cta-primary" to={DONATE_URL}>
+          Support Our Mission
+        </CtaLink>
       </div>
     </section>
   )

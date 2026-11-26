@@ -1,5 +1,7 @@
 import './resources-page.css'
 import wearPurplePdf from '../assets/wear-purple-dvam-2026.pdf'
+import ContactCtaSection from './ContactCtaSection'
+import { BOOK_CALL_PATH, PROGRAMS_PATH } from '../constants/links'
 
 const gridResources = [
   // C2E Support
@@ -348,6 +350,17 @@ export default function ResourcesSection() {
           </section>
         )
       })}
+
+      <ContactCtaSection
+        headingId="resources-cta-title"
+        title="Looking for More Personal Support?"
+        description="Our 6-week program and one-on-one conversations offer guidance rooted in faith and community."
+        actions={[
+          { label: 'Explore Our Programs', to: PROGRAMS_PATH },
+          { label: 'Book a Call', to: BOOK_CALL_PATH, variant: 'outline' }
+        ]}
+        reveal={false}
+      />
 
     </main>
   )

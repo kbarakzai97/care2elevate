@@ -219,3 +219,28 @@
 		padding: 28px 24px;
 	}
 }
+
+.nb-featured-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px 20px;
+	margin-top: 6px;
+}
+
+.nb-featured-actions .nb-register-btn {
+	margin-top: 0;
+}
+
+.nb-call-link {
+	color: #3E766E;
+	font-size: 0.9rem;
+	font-weight: 700;
+	text-decoration: underline;
+	text-underline-offset: 4px;
+}
+
+.nb-call-link:hover,
+.nb-call-link:focus-visible {
+	color: #D66252;
+}

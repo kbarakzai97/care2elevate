@@ -3,6 +3,8 @@ import circleOfSistersImage from '../assets/0eef6ebe-c61d-4729-baff-7635ac5156e7
 import friendsTalkingImage from '../assets/mask-group-5-sharp.webp'
 import travelingTogetherImage from '../assets/lauren-1-sharp.jpeg'
 import './our-story-section.css'
+import ContactCtaSection from './ContactCtaSection'
+import { DONATE_URL, REGISTER_URL } from '../constants/links'
 
 const milestones = [
   {
@@ -154,6 +156,17 @@ export default function OurStorySection({ id = 'our-story' }) {
           </p>
         </div>
       </div>
+
+      <ContactCtaSection
+        headingId="our-story-cta-title"
+        title="Be Part of the Next Chapter"
+        description="Join a healing circle for yourself, or support the work so another sister can."
+        actions={[
+          { label: 'Join a Program', to: REGISTER_URL },
+          { label: 'Support Our Mission', to: DONATE_URL, variant: 'outline' }
+        ]}
+        reveal={false}
+      />
 
     </section>
   )
