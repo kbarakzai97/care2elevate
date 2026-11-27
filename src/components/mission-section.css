@@ -53,7 +53,7 @@
 
 /* ── Intro ── */
 .mission-intro {
-	max-width: 760px;
+	max-width: 960px;
 	margin: 0 auto;
 	padding: 8px 24px 72px;
 	display: flex;
@@ -151,7 +151,7 @@
 }
 
 .mission-column {
-	max-width: 720px;
+	max-width: 960px;
 	margin: 0 auto;
 	display: flex;
 	flex-direction: column;
@@ -159,7 +159,7 @@
 }
 
 .mission-column--wide {
-	max-width: 880px;
+	max-width: 1120px;
 }
 
 /* ── Three pillars ── */

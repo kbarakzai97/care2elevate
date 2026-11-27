@@ -1,4 +1,5 @@
 import familyImage from '../assets/women-wearing-hijab-having-good-time.webp'
+import sunsetSistersImage from '../assets/sisters-heart-hands-sunset.webp'
 import { Link } from 'react-router-dom'
 import HealingJourneySection from './HealingJourneySection'
 import ContactCtaSection from './ContactCtaSection'
@@ -85,8 +86,8 @@ export default function NewBeginningPage() {
       {/* Healing journey timeline */}
       <HealingJourneySection />
 
-      {/* Truths + portrait */}
-      <section className="nb-split">
+      {/* Truths + photo */}
+      <section className="nb-split nb-split-landscape">
         <div>
           <h2 className="nb-truths-heading">From Divorce to a New Beginning</h2>
           <p className="nb-truths-intro">
@@ -98,7 +99,7 @@ export default function NewBeginningPage() {
             ))}
           </ul>
         </div>
-        <img className="nb-portrait" src={familyImage} alt="Women wearing hijab smiling and enjoying time together" loading="lazy" />
+        <img className="nb-portrait nb-portrait-sunset" src={sunsetSistersImage} alt="Four women sitting together on a beach at sunset, making heart shapes with their hands" loading="lazy" />
       </section>
 
       <ContactCtaSection

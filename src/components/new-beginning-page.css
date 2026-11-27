@@ -188,6 +188,17 @@
 	border-radius: 16px;
 }
 
+/* Wide sunset photo: landscape frame so all four women stay in view */
+.nb-split-landscape {
+	grid-template-columns: minmax(0, 1fr) 480px;
+	align-items: center;
+}
+
+.nb-portrait-sunset {
+	aspect-ratio: 7 / 5;
+	object-position: center;
+}
+
 /* ── Responsive ── */
 @media (max-width: 900px) {
 	.nb-featured {
