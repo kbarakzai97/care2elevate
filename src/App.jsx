@@ -16,6 +16,7 @@ import ValuesSection from './components/ValuesSection'
 import TestimonialsSection from './components/TestimonialsSection'
 import QuoteBanner from './components/QuoteBanner'
 import ContactCtaSection from './components/ContactCtaSection'
+import { CONTACT_PATH, DONATE_URL } from './constants/links'
 import VideoSection from './components/VideoSection'
 
 // Inner pages — loaded only when the user navigates to them
@@ -55,7 +56,14 @@ function HomePage() {
       <ServicesSection />
       <WhyChooseUsSection />
       <TestimonialsSection />
-      <ContactCtaSection />
+      <ContactCtaSection
+        tone="coral"
+        description="Stories like these are why we do this work. Have a question or want to learn more about our programs? We'd love to hear from you, or you can help more sisters find support."
+        actions={[
+          { label: 'Contact Us', to: CONTACT_PATH },
+          { label: 'Support Our Mission', to: DONATE_URL, variant: 'outline' }
+        ]}
+      />
     </main>
   )
 }

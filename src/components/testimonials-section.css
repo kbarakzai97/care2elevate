@@ -153,21 +153,3 @@
 		font-size: 1.3rem;
 	}
 }
-
-.testimonials-cta {
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	gap: 16px;
-	max-width: 720px;
-	margin: 56px auto 0;
-	text-align: center;
-}
-
-.testimonials-cta-text {
-	margin: 0;
-	color: #454842;
-	font-family: 'Source Sans 3', sans-serif;
-	font-size: 1.05rem;
-	line-height: 1.6;
-}

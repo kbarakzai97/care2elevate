@@ -166,6 +166,7 @@ export default function OurStorySection({ id = 'our-story' }) {
           { label: 'Support Our Mission', to: DONATE_URL, variant: 'outline' }
         ]}
         reveal={false}
+        tone="coral"
       />
 
     </section>

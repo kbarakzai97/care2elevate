@@ -360,6 +360,7 @@ export default function ResourcesSection() {
           { label: 'Book a Call', to: BOOK_CALL_PATH, variant: 'outline' }
         ]}
         reveal={false}
+        tone="coral"
       />
 
     </main>

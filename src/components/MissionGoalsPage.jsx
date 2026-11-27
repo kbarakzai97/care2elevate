@@ -21,6 +21,7 @@ export default function MissionGoalsPage() {
           { label: 'Support Our Mission', to: DONATE_URL, variant: 'outline' }
         ]}
         reveal={false}
+        tone="coral"
       />
     </main>
   )
