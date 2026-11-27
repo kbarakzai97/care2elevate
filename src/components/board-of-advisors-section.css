@@ -2,21 +2,6 @@
 	background: #ffffff;
 }
 
-/* ── Editorial ruled header ── */
-.wwa-hero {
-	padding: 52px max(clamp(24px, 7vw, 88px), calc((100% - 1120px) / 2)) 32px;
-	text-align: center;
-}
-
-.wwa-hero-title {
-	margin: 0;
-	font-family: 'Capriola', sans-serif;
-	font-size: clamp(2.6rem, 5.5vw, 4.2rem);
-	font-weight: 400;
-	color: #3E766E;
-	line-height: 1;
-}
-
 /* ── Featured card — circular portrait with soft background circles ── */
 .wwa-featured {
 	position: relative;

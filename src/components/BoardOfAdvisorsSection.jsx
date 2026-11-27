@@ -120,11 +120,6 @@ export default function BoardOfAdvisorsSection({ id = 'board-of-advisors' }) {
   return (
     <section id={id} className="wwa-page">
 
-      {/* Page title */}
-      <div className="wwa-hero">
-        <h1 className="wwa-hero-title">Our People</h1>
-      </div>
-
       {/* Featured card */}
       <article className="wwa-featured">
         <div className="wwa-featured-img">

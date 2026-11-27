@@ -65,6 +65,40 @@
 	color: #ffffff;
 }
 
+/* ── Coral variant ── */
+.contact-cta-section-coral {
+	background: #D66252;
+}
+
+.contact-cta-section-coral .contact-cta-title,
+.contact-cta-section-coral .contact-cta-text {
+	color: #ffffff;
+}
+
+.contact-cta-section-coral .contact-cta-button.home-cta-primary {
+	background: #ffffff;
+	color: #D66252;
+	border-color: #ffffff;
+}
+
+.contact-cta-section-coral .contact-cta-button.home-cta-primary:hover,
+.contact-cta-section-coral .contact-cta-button.home-cta-primary:focus-visible {
+	background: transparent;
+	color: #ffffff;
+	border-color: #ffffff;
+}
+
+.contact-cta-section-coral .contact-cta-button-outline {
+	color: #ffffff;
+	border-color: #ffffff;
+}
+
+.contact-cta-section-coral .contact-cta-button-outline:hover,
+.contact-cta-section-coral .contact-cta-button-outline:focus-visible {
+	background: #ffffff;
+	color: #D66252;
+}
+
 @media (max-width: 760px) {
 	.contact-cta-inner {
 		flex-direction: column;

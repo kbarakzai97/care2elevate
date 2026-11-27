@@ -13,10 +13,15 @@ export default function ContactCtaSection({
   description = "Have a question or want to learn more about our programs? We'd love to hear from you.",
   actions = defaultActions,
   // Scroll-reveal animation only runs on the home page
-  reveal = true
+  reveal = true,
+  // 'light' (beige) or 'coral'
+  tone = 'light'
 }) {
   return (
-    <section className="contact-cta-section" aria-labelledby={headingId}>
+    <section
+      className={`contact-cta-section${tone === 'coral' ? ' contact-cta-section-coral' : ''}`}
+      aria-labelledby={headingId}
+    >
       <div className="contact-cta-inner" data-reveal={reveal ? 'up' : undefined}>
         <div className="contact-cta-copy">
           <h2 id={headingId} className="contact-cta-title">{title}</h2>
