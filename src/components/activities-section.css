@@ -174,7 +174,83 @@
 	outline-offset: 3px;
 }
 
-/* ── Community cards (2 × 2) ── */
+/* Flyer image in a small card: show the whole flyer */
+.act-card-img--flyer {
+	background: #F8F4EF;
+}
+
+.act-card-img--flyer img {
+	object-fit: contain;
+}
+
+/* ── Community cards carousel ── */
+.act-carousel {
+	grid-column: 1 / -1;
+	position: relative;
+	min-width: 0;
+}
+
+.act-carousel-track {
+	display: grid;
+	grid-auto-flow: column;
+	grid-auto-columns: calc((100% - 3 * 20px) / 4);
+	gap: 20px;
+	overflow-x: auto;
+	scroll-snap-type: x mandatory;
+	scrollbar-width: none;
+	padding-bottom: 4px;
+}
+
+.act-carousel-track::-webkit-scrollbar {
+	display: none;
+}
+
+.act-carousel-track > .act-card {
+	scroll-snap-align: start;
+}
+
+.act-carousel-btn {
+	position: absolute;
+	top: calc(50% - 22px);
+	z-index: 2;
+	width: 44px;
+	height: 44px;
+	border-radius: 50%;
+	border: 1px solid #E3ECE4;
+	background: #ffffff;
+	color: #3E766E;
+	font-size: 1.8rem;
+	line-height: 1;
+	padding: 0 0 4px;
+	cursor: pointer;
+	box-shadow: 0 4px 14px rgba(43, 36, 32, 0.12);
+	transition: background 160ms ease, color 160ms ease, opacity 160ms ease;
+}
+
+.act-carousel-btn--prev {
+	left: -22px;
+}
+
+.act-carousel-btn--next {
+	right: -22px;
+}
+
+.act-carousel-btn:hover:not(:disabled) {
+	background: #3E766E;
+	color: #ffffff;
+}
+
+.act-carousel-btn:focus-visible {
+	outline: 2px solid #3E766E;
+	outline-offset: 3px;
+}
+
+.act-carousel-btn:disabled {
+	opacity: 0;
+	pointer-events: none;
+}
+
+/* ── Community cards ── */
 .act-card {
 	border: 1px solid #E3ECE4;
 	border-radius: 16px;
@@ -187,10 +263,14 @@
 .act-card-img {
 	position: relative;
 	width: 100%;
-	aspect-ratio: 4 / 3;
+	height: 180px;
+	flex-shrink: 0;
+	overflow: hidden;
 }
 
 .act-card-img img {
+	position: absolute;
+	inset: 0;
 	display: block;
 	width: 100%;
 	height: 100%;
@@ -226,10 +306,10 @@
 }
 
 .act-card-body {
-	padding: 22px 22px 26px;
+	padding: 16px 18px 18px;
 	display: flex;
 	flex-direction: column;
-	gap: 8px;
+	gap: 6px;
 	flex: 1;
 }
 
@@ -244,14 +324,14 @@
 
 .act-card-desc {
 	margin: 0;
-	font-size: 0.9rem;
-	line-height: 1.62;
+	font-size: 0.86rem;
+	line-height: 1.5;
 	color: #444445;
 	flex: 1;
 }
 
 .act-card-link {
-	margin-top: 6px;
+	margin-top: 2px;
 	color: #3E766E;
 	font-size: 0.8rem;
 	font-weight: 700;
@@ -292,6 +372,18 @@
 	.act-schedule-time {
 		display: none;
 	}
+
+	.act-carousel-track {
+		grid-auto-columns: calc((100% - 20px) / 2);
+	}
+
+	.act-carousel-btn--prev {
+		left: -12px;
+	}
+
+	.act-carousel-btn--next {
+		right: -12px;
+	}
 }
 
 @media (max-width: 560px) {
@@ -301,5 +393,9 @@
 
 	.act-featured-img {
 		min-height: 180px;
+	}
+
+	.act-carousel-track {
+		grid-auto-columns: 85%;
 	}
 }

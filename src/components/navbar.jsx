@@ -3,6 +3,20 @@ import './navbar.css'
 import { Link, useLocation } from 'react-router-dom'
 import logo from '../assets/logo.png'
 
+// Shared by the desktop and mobile menus so both always list the same pages
+const aboutLinks = [
+    { to: '/our-story', label: 'Our Story' },
+    { to: '/mission', label: 'Mission & Goals' },
+    { to: '/our-people', label: 'Our People' },
+]
+
+const mainLinks = [
+    { to: '/new-beginning', label: 'Programs' },
+    { to: '/activities', label: 'Activities' },
+    { to: '/resources', label: 'Resources' },
+    { to: '/contact', label: 'Contact Us' },
+]
+
 export default function Navbar() {
     const [isAboutOpen, setIsAboutOpen] = useState(false)
 
@@ -58,15 +72,14 @@ export default function Navbar() {
             About Us
           </span>
           <ul className={`nav-dropdown-menu${isAboutOpen ? ' nav-dropdown-menu-open' : ''}`}>
-            <li><Link to="/our-story" onClick={closeAboutDropdown}>Our Story</Link></li>
-            <li><Link to="/mission" onClick={closeAboutDropdown}>Mission &amp; Goals</Link></li>
-            <li><Link to="/our-people" onClick={closeAboutDropdown}>Our People</Link></li>
+            {aboutLinks.map((link) => (
+              <li key={link.to}><Link to={link.to} onClick={closeAboutDropdown}>{link.label}</Link></li>
+            ))}
           </ul>
         </li>
-        <li><Link to="/new-beginning">Programs</Link></li>
-        <li><Link to="/activities">Activities</Link></li>
-        <li><Link to="/resources">Resources</Link></li>
-        <li><Link to="/contact">Contact Us</Link></li>
+        {mainLinks.map((link) => (
+          <li key={link.to}><Link to={link.to}>{link.label}</Link></li>
+        ))}
         <li>
           <a
             className="nav-donate-btn"
@@ -97,11 +110,25 @@ export default function Navbar() {
       aria-label="Mobile navigation"
     >
       <ul className="nav-mobile-links">
-        <li>
-          <Link className="nav-mobile-link" to="/new-beginning" onClick={closeMobileMenu}>
-            Programs
-          </Link>
+        <li className="nav-mobile-group">
+          <span className="nav-mobile-group-label">About Us</span>
+          <ul className="nav-mobile-sublinks">
+            {aboutLinks.map((link) => (
+              <li key={link.to}>
+                <Link className="nav-mobile-link nav-mobile-sublink" to={link.to} onClick={closeMobileMenu}>
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </li>
+        {mainLinks.map((link) => (
+          <li key={link.to}>
+            <Link className="nav-mobile-link" to={link.to} onClick={closeMobileMenu}>
+              {link.label}
+            </Link>
+          </li>
+        ))}
         <li>
           <a
             className="nav-donate-btn nav-mobile-donate"

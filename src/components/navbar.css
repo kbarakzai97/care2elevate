@@ -273,7 +273,7 @@
         padding: 8px 20px 20px;
         display: flex;
         flex-direction: column;
-        gap: 12px;
+        gap: 4px;
         font-family: 'Source Sans 3', sans-serif;
     }
 
@@ -292,7 +292,37 @@
         color: #3E766E;
     }
 
+    /* Long menus scroll instead of running off short screens */
+    .nav-mobile-menu {
+        max-height: calc(100vh - 80px);
+        max-height: calc(100dvh - 80px);
+        overflow-y: auto;
+    }
+
+    .nav-mobile-group-label {
+        display: block;
+        padding: 12px 4px 4px;
+        color: #3E766E;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+    }
+
+    .nav-mobile-sublinks {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .nav-mobile-sublink {
+        padding-left: 16px;
+        font-size: 17px;
+        font-weight: 500;
+    }
+
     .nav-mobile-donate {
+        margin-top: 12px;
         width: 100%;
         padding: 12px 20px;
         font-size: 17px;
