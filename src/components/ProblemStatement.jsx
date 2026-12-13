@@ -41,7 +41,7 @@ export default function ProblemStatement() {
       </p>
 
       <div className="ps-cta">
-        <Link className="home-cta home-cta-primary" to={ABOUT_WORK_PATH}>
+        <Link className="home-cta home-cta-secondary" to={ABOUT_WORK_PATH}>
           Learn More About Our Work
         </Link>
       </div>

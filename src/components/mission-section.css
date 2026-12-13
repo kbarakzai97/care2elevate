@@ -53,14 +53,13 @@
 
 /* ── Intro ── */
 .mission-intro {
-	max-width: 960px;
-	margin: 0 auto;
-	padding: 8px 24px 72px;
+	padding: 72px var(--mission-gutter);
+	background: #FBF8F3;
 	display: flex;
 	flex-direction: column;
-	align-items: center;
+	align-items: flex-start;
 	gap: 18px;
-	text-align: center;
+	text-align: left;
 }
 
 .mission-eyebrow {
@@ -104,7 +103,7 @@
 
 /* ── Our Mission — photo + text ── */
 .mission-body {
-	padding: 0 var(--mission-gutter) 88px;
+	padding: 88px var(--mission-gutter);
 	display: grid;
 	grid-template-columns: 1fr 1fr;
 	gap: 40px 64px;
@@ -114,14 +113,14 @@
 .mission-photo {
 	border-radius: 24px;
 	overflow: hidden;
-	aspect-ratio: 4 / 5;
+	aspect-ratio: 4 / 3;
 }
 
 .mission-photo img {
 	width: 100%;
 	height: 100%;
 	object-fit: cover;
-	object-position: center 30%;
+	object-position: center 70%;
 	display: block;
 }
 
@@ -151,15 +150,38 @@
 }
 
 .mission-column {
-	max-width: 960px;
-	margin: 0 auto;
 	display: flex;
 	flex-direction: column;
 	gap: 18px;
 }
 
-.mission-column--wide {
-	max-width: 1120px;
+/* ── Photos beside text (Why Care2Elevate Exists) ── */
+.mission-band--split {
+	display: grid;
+	grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+	gap: clamp(40px, 5vw, 72px);
+	align-items: center;
+}
+
+/* One wide photo on top, two square photos below */
+.mission-photos {
+	order: 1;
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 12px;
+}
+
+.mission-photos img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 1;
+	object-fit: cover;
+	border-radius: 16px;
+}
+
+.mission-photos img:first-child {
+	grid-column: 1 / -1;
+	aspect-ratio: 3 / 2;
 }
 
 /* ── Three pillars ── */
@@ -384,14 +406,13 @@
 @media (max-width: 900px) {
 	.mission-pillars {
 		grid-template-columns: 1fr;
-		max-width: 640px;
-		margin: 0 auto;
 	}
 }
 
 @media (max-width: 760px) {
 	.mission-body {
 		grid-template-columns: 1fr;
+		padding-top: 64px;
 		padding-bottom: 64px;
 	}
 
@@ -406,6 +427,16 @@
 
 	.mission-topics {
 		grid-template-columns: 1fr;
+	}
+
+	.mission-band--split {
+		grid-template-columns: 1fr;
+	}
+
+	.mission-photos {
+		order: 0;
+		width: min(100%, 380px);
+		margin: 0 auto;
 	}
 
 	.mission-closing {
@@ -426,6 +457,7 @@
 
 @media (max-width: 640px) {
 	.mission-intro {
+		padding-top: 56px;
 		padding-bottom: 56px;
 	}
 

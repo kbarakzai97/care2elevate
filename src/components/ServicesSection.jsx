@@ -17,6 +17,10 @@ export default function ServicesSection({
   recoveryIconAlt = 'A mother and daughter holding hands',
   recoveryPhotoSrc = recoveryPhoto,
   recoveryPhotoAlt = 'A mother in hijab sitting with her young daughter at home',
+  recoveryPhotoCredit = {
+    label: 'Image by magnific',
+    href: 'https://www.magnific.com/free-photo/front-view-islamic-family-home_33808591.htm'
+  },
   recoveryTitle = '6 Week Recovery Program',
   recoveryText = 'A guided, faith based program to help you process grief, rebuild your karamah, and create a hopeful path forward',
   recoveryHighlightedTruth = 'Healing is not forgetting what happened; it is learning not to let it choose for you again.',
@@ -60,6 +64,16 @@ export default function ServicesSection({
         <article className="service-card">
           <div className="service-media">
             <img className="service-photo" src={recoveryPhotoSrc} alt={recoveryPhotoAlt} loading="lazy" />
+            {recoveryPhotoCredit && (
+              <a
+                className="service-photo-credit"
+                href={recoveryPhotoCredit.href}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {recoveryPhotoCredit.label}
+              </a>
+            )}
             <div className="service-icon-wrap">
               <img src={recoveryIconSrc} alt={recoveryIconAlt} loading="lazy" />
             </div>

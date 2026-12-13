@@ -19,19 +19,44 @@
 
 /* ── Featured program card ── */
 .nb-featured {
-	margin: 48px max(clamp(24px, 7vw, 88px), calc((100% - 1120px) / 2));
+	--nb-gutter: max(clamp(24px, 7vw, 88px), calc((100vw - 1120px) / 2));
+	margin: 48px 0 0;
 	background: #3E766E;
-	border-radius: 20px;
 	overflow: hidden;
 	display: grid;
-	grid-template-columns: 1fr 1.1fr;
+	grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
 }
 
 .nb-featured-img {
-	min-height: 360px;
+	position: relative;
+	min-height: 0;
 }
 
+/* Attribution label in the photo's bottom-right corner */
+.nb-photo-credit {
+	position: absolute;
+	right: 10px;
+	bottom: 10px;
+	z-index: 1;
+	padding: 2px 8px;
+	border-radius: 999px;
+	background: rgba(0, 0, 0, 0.45);
+	color: #ffffff;
+	font-family: 'Source Sans 3', sans-serif;
+	font-size: 0.7rem;
+	text-decoration: none;
+}
+
+.nb-photo-credit:hover,
+.nb-photo-credit:focus-visible {
+	background: rgba(0, 0, 0, 0.65);
+	text-decoration: underline;
+}
+
+/* Absolutely positioned so the photo fills the column without stretching the card */
 .nb-featured-img img {
+	position: absolute;
+	inset: 0;
 	width: 100%;
 	height: 100%;
 	object-fit: cover;
@@ -40,19 +65,10 @@
 }
 
 .nb-featured-content {
-	padding: 44px 44px 44px 40px;
+	padding: 40px clamp(32px, 4vw, 56px);
 	display: flex;
 	flex-direction: column;
-	gap: 14px;
-}
-
-.nb-featured-eyebrow {
-	font-size: .7rem;
-	font-weight: 700;
-	letter-spacing: .1em;
-	text-transform: uppercase;
-	color: #E8AC4F;
-	font-family: 'Source Sans 3', sans-serif;
+	gap: 12px;
 }
 
 .nb-featured-title {
@@ -82,9 +98,9 @@
 }
 
 .nb-checklist {
-	display: flex;
-	flex-direction: column;
-	gap: 10px;
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 10px 32px;
 	margin: 4px 0 0;
 	padding: 0;
 	list-style: none;
@@ -107,31 +123,6 @@
 	height: 18px;
 	margin-top: 2px;
 	fill: #E8AC4F;
-}
-
-/* ── Register button ── */
-.nb-register-btn {
-	display: inline-flex;
-	align-items: center;
-	gap: 6px;
-	margin-top: 6px;
-	padding: 10px 18px;
-	background: #E8AC4F;
-	color: #1a1a1a;
-	font-size: 0.75rem;
-	font-weight: 700;
-	letter-spacing: 0.07em;
-	text-transform: uppercase;
-	text-decoration: none;
-	border-radius: 4px;
-	font-family: 'Source Sans 3', sans-serif;
-	transition: background 0.18s ease;
-	align-self: flex-start;
-}
-
-.nb-register-btn:hover,
-.nb-register-btn:focus-visible {
-	background: #d99a38;
 }
 
 /* ── Truths + portrait split ── */
@@ -188,14 +179,14 @@
 	border-radius: 16px;
 }
 
-/* Wide sunset photo: landscape frame so all four women stay in view */
-.nb-split-landscape {
-	grid-template-columns: minmax(0, 1fr) 480px;
+/* Group photo: portrait frame matching the photo's 3:4 shape */
+.nb-split-group {
+	grid-template-columns: minmax(0, 1fr) 420px;
 	align-items: center;
 }
 
-.nb-portrait-sunset {
-	aspect-ratio: 7 / 5;
+.nb-portrait-group {
+	aspect-ratio: 3 / 4;
 	object-position: center;
 }
 
@@ -210,6 +201,11 @@
 		aspect-ratio: 16 / 9;
 	}
 
+	.nb-featured-content {
+		padding-left: var(--nb-gutter);
+		padding-right: var(--nb-gutter);
+	}
+
 	.nb-split {
 		grid-template-columns: 1fr;
 	}
@@ -218,16 +214,23 @@
 		max-width: 420px;
 		aspect-ratio: 16 / 9;
 	}
+
+	.nb-portrait-group {
+		aspect-ratio: 3 / 4;
+	}
 }
 
 @media (max-width: 640px) {
 	.nb-featured {
-		margin: 32px 20px;
-		border-radius: 16px;
+		margin: 32px 0 0;
 	}
 
 	.nb-featured-content {
-		padding: 28px 24px;
+		padding: 28px 20px;
+	}
+
+	.nb-checklist {
+		grid-template-columns: 1fr;
 	}
 }
 
@@ -240,18 +243,7 @@
 }
 
 .nb-featured-actions .nb-register-btn {
-	margin-top: 0;
+	order: 1;
+	margin-left: auto;
 }
 
-.nb-call-link {
-	color: #3E766E;
-	font-size: 0.9rem;
-	font-weight: 700;
-	text-decoration: underline;
-	text-underline-offset: 4px;
-}
-
-.nb-call-link:hover,
-.nb-call-link:focus-visible {
-	color: #D66252;
-}

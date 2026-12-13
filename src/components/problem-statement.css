@@ -77,14 +77,3 @@
 .ps-cta {
 	grid-column: 1 / -1;
 }
-
-.ps-cta .home-cta-primary {
-	background: #3E766E;
-}
-
-.ps-cta .home-cta-primary:hover,
-.ps-cta .home-cta-primary:focus-visible {
-	background: #ffffff;
-	color: #3E766E;
-	border-color: #3E766E;
-}

@@ -1,7 +1,7 @@
 import { Fragment } from 'react'
 import familyImage from '../assets/women-wearing-hijab-having-good-time.webp'
-import groupImage from '../assets/two-arabic-muslim-girls.webp'
-import prayingImage from '../assets/woman-praying-indoors-front-view.webp'
+import groupImage from '../assets/praying.avif'
+import prayingImage from '../assets/photo-1730359298150-e39cb13bea37.avif'
 import flexibilityIcon from '../assets/flexibility_circle.png'
 import faithIcon from '../assets/faith_circle.png'
 import leadershipIcon from '../assets/leadership_circle.png'
@@ -17,7 +17,11 @@ const defaultValues = [
     title: 'Sakinah',
     text: "Sakinah is the deep peace that comes from trusting Allah's plan. It is a sense of calm in the heart, even amid life's challenges and the assurance that you are never alone.",
     mediaSrc: familyImage,
-    mediaAlt: 'Women in hijab laughing together'
+    mediaAlt: 'Women in hijab laughing together',
+    mediaCredit: {
+      label: 'Image by magnific',
+      href: 'https://www.magnific.com/free-photo/women-wearing-hijab-having-good-time_22127275.htm'
+    }
   },
   {
     key: 'sabr',
@@ -28,7 +32,7 @@ const defaultValues = [
     title: 'Sabr',
     text: "Sabr is the strength to persevere through difficulties with faith and steadfastness. It is trusting in Allah's wisdom, even when the path is unclear, and believing that ease follows hardship.",
     mediaSrc: groupImage,
-    mediaAlt: 'Two Muslim girls spending time together'
+    mediaAlt: 'A moment of quiet prayer'
   },
   {
     key: 'karamah',
@@ -39,7 +43,7 @@ const defaultValues = [
     title: 'Karamah',
     text: 'Karamah is the inherent dignity and value that Allah has given to every person. It means knowing your worth, honoring your boundaries, and living with self-respect and purpose.',
     mediaSrc: prayingImage,
-    mediaAlt: 'Woman praying indoors'
+    mediaAlt: 'A moment of quiet reflection'
   }
 ]
 
@@ -63,6 +67,16 @@ export default function ValuesSection({
             <Fragment key={value.key}>
               <div className={`value-photo value-col-${index + 1} ${photoOnTop ? 'value-row-top' : 'value-row-bottom'}`}>
                 <img className={value.mediaImgClass} src={value.mediaSrc} alt={value.mediaAlt} loading="lazy" />
+                {value.mediaCredit && (
+                  <a
+                    className="value-photo-credit"
+                    href={value.mediaCredit.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {value.mediaCredit.label}
+                  </a>
+                )}
               </div>
               <article className={`value-card ${value.cardClass} value-col-${index + 1} ${photoOnTop ? 'value-row-bottom' : 'value-row-top'}`}>
                 <div className="value-icon-circle">

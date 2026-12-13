@@ -95,8 +95,8 @@
 	padding: 48px max(clamp(24px, 7vw, 88px), calc((100% - 1120px) / 2)) 0;
 }
 
-.resources-category:last-of-type {
-	padding-bottom: 88px;
+.resources-category + .contact-cta-section {
+	margin-top: 88px;
 }
 
 .resources-category-label {

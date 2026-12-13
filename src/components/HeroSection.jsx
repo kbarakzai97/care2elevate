@@ -9,7 +9,7 @@ export default function HeroSection({
   description = 'Care2Elevate guides divorced Muslim women through a compassionate online program, rooted in Islamic teachings that helps them process grief, restore their karamah and sakinah, and step forward with clarity.',
   ctaLabel = 'Begin Your Journey',
   ctaTo = '/resources',
-  secondaryCtaLabel = 'Book a Call',
+  secondaryCtaLabel = 'Contact US',
   secondaryCtaTo = BOOK_CALL_PATH,
   backgroundSrc = heroBackground
 }) {
@@ -25,11 +25,11 @@ export default function HeroSection({
         </h1>
         <p className="home-description">{description}</p>
         <div className="home-hero-actions">
-          <Link className="home-hero-cta" to={ctaTo}>
+          <Link className="home-cta home-cta-secondary" to={ctaTo}>
             {ctaLabel}
           </Link>
           {secondaryCtaLabel && (
-            <Link className="home-hero-cta home-hero-cta-outline" to={secondaryCtaTo}>
+            <Link className="home-cta home-hero-cta-outline" to={secondaryCtaTo}>
               {secondaryCtaLabel}
             </Link>
           )}

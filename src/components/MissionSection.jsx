@@ -1,4 +1,7 @@
-import friendsTalkingImage from '../assets/islamic-women-friends-talking-having-fun.webp'
+import seminoleFallsImage from '../assets/seminole-falls-group.jpg'
+import kayakingImage from '../assets/activity2.jpg'
+import quranCircleImage from '../assets/activity3.jpg'
+import trailHikeImage from '../assets/outdooractivity.jpg'
 import './mission-section.css'
 
 const pillars = [
@@ -27,6 +30,24 @@ const pillars = [
       'We encourage women to give themselves time to grieve, reflect, and grow before making major decisions about their next chapter.',
       'The goal is not perfection. It is progress: becoming more aware of your needs, your values, your boundaries, and the life you want to build.'
     ]
+  }
+]
+
+const existsPhotos = [
+  {
+    src: kayakingImage,
+    alt: 'Sisters paddling kayaks together along a tree-lined river',
+    position: 'center 45%'
+  },
+  {
+    src: quranCircleImage,
+    alt: 'Women seated on a masjid carpet reading the Quran together',
+    position: 'center 35%'
+  },
+  {
+    src: trailHikeImage,
+    alt: 'Smiling women on a nature trail hike in front of a park map',
+    position: 'center'
   }
 ]
 
@@ -80,8 +101,8 @@ export default function MissionSection({
       <div className="mission-body">
         <div className="mission-photo">
           <img
-            src={friendsTalkingImage}
-            alt="Three Muslim women laughing and talking together outdoors"
+            src={seminoleFallsImage}
+            alt="A smiling group of Care2Elevate sisters and a young girl in front of Seminole Falls on a nature outing"
             loading="lazy"
           />
         </div>
@@ -97,7 +118,18 @@ export default function MissionSection({
       </div>
 
       {/* Why Care2Elevate Exists */}
-      <div className="mission-band mission-band--cream">
+      <div className="mission-band mission-band--cream mission-band--split">
+        <div className="mission-photos">
+          {existsPhotos.map((photo) => (
+            <img
+              key={photo.alt}
+              src={photo.src}
+              alt={photo.alt}
+              loading="lazy"
+              style={{ objectPosition: photo.position }}
+            />
+          ))}
+        </div>
         <div className="mission-column">
           <h2 className="mission-heading">Why Care2Elevate Exists</h2>
           <p className="mission-paragraph">
@@ -200,7 +232,7 @@ export default function MissionSection({
 
       {/* What You Can Explore With Us */}
       <div className="mission-band">
-        <div className="mission-column mission-column--wide">
+        <div className="mission-column">
           <h2 className="mission-heading">What You Can Explore With Us</h2>
           <p className="mission-paragraph">
             Our support program creates space to discuss the realities of life after divorce, including:

@@ -132,6 +132,14 @@ export default function ActivitiesSection() {
             <article className="act-card">
               <div className="act-card-img">
                 <img src={exerciseImg} alt="Smiling woman in hijab doing a yoga tree pose at home with a laptop on her mat" loading="lazy" style={{ objectPosition: 'center 30%' }} />
+                <a
+                  className="act-card-credit"
+                  href="https://www.magnific.com/free-photo/home-sport-muslim-women-smiling-arabic-girl-hijab-practicing-online-yoga-watching-video-tutorial-laptop-excersising-living-room_15321538.htm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Image by magnific
+                </a>
                 <div className="act-card-tags">
                   <span className="act-card-tag">Virtual</span>
                 </div>

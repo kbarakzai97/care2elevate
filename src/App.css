@@ -11,7 +11,9 @@
 	text-decoration: none;
 	border: 2px solid transparent;
 	border-radius: 12px;
-	transition: filter 180ms ease, border-color 180ms ease;
+	font-family: inherit;
+	cursor: pointer;
+	transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
 }
 
 .home-cta-primary {

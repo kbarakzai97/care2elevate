@@ -74,7 +74,7 @@ export default function ContactUs() {
         <form className="contact-form" onSubmit={handleSubmit}>
           <div className="contact-form-row">
             <div className="contact-form-field">
-              <label htmlFor="contact-first-name">First name</label>
+              <label htmlFor="contact-first-name">First Name</label>
               <input
                 id="contact-first-name"
                 name="firstName"
@@ -87,7 +87,7 @@ export default function ContactUs() {
               />
             </div>
             <div className="contact-form-field">
-              <label htmlFor="contact-last-name">Last name</label>
+              <label htmlFor="contact-last-name">Last Name</label>
               <input
                 id="contact-last-name"
                 name="lastName"
@@ -132,8 +132,8 @@ export default function ContactUs() {
             maxLength={2000}
             required
           />
-          <button type="submit" disabled={status === 'sending'}>
-            {status === 'sending' ? 'Sending…' : 'Send message'}
+          <button type="submit" className="home-cta home-cta-secondary" disabled={status === 'sending'}>
+            {status === 'sending' ? 'Sending…' : 'Send Message'}
           </button>
           <p className={`contact-status contact-status-${status}`} aria-live="polite" role="status">
             {status === 'sent' && 'Your message has been sent. Thank you for reaching out.'}

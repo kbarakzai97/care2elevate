@@ -1,9 +1,8 @@
 import familyImage from '../assets/women-wearing-hijab-having-good-time.webp'
-import sunsetSistersImage from '../assets/sisters-heart-hands-sunset.webp'
-import { Link } from 'react-router-dom'
+import groupPhotoImage from '../assets/groupphoto.jpg'
 import HealingJourneySection from './HealingJourneySection'
 import ContactCtaSection from './ContactCtaSection'
-import { BOOK_CALL_PATH, DONATE_URL, REGISTER_URL } from '../constants/links'
+import { DONATE_URL, REGISTER_URL } from '../constants/links'
 import './new-beginning-page.css'
 
 const focusPoints = [
@@ -48,9 +47,16 @@ export default function NewBeginningPage() {
       <article className="nb-featured">
         <div className="nb-featured-img">
           <img src={familyImage} alt="Women wearing hijab smiling and enjoying time together" loading="lazy" />
+          <a
+            className="nb-photo-credit"
+            href="https://www.magnific.com/free-photo/women-wearing-hijab-having-good-time_22127275.htm"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Image by magnific
+          </a>
         </div>
         <div className="nb-featured-content">
-          <span className="nb-featured-eyebrow">✦ Current Program</span>
           <h2 className="nb-featured-title">6-Week Divorce Recovery Program</h2>
           <p className="nb-featured-text">
             A comprehensive and compassionate guide designed to help you navigate the intricate terrain of the grief cycle, overcome the profound loss of a marriage, and empower yourself to move forward with confidence and mindfulness. Divorce is undoubtedly one of life&rsquo;s most challenging experiences, ushering in a wave of emotions that can be overwhelming and complex. In the midst of heartache and change, it&rsquo;s crucial to recognize that healing is not a linear path but a journey through the multifaceted stages of grief.
@@ -72,13 +78,10 @@ export default function NewBeginningPage() {
               href={REGISTER_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="nb-register-btn"
+              className="home-cta home-cta-secondary nb-register-btn"
             >
               Register Now →
             </a>
-            <Link className="nb-call-link" to={BOOK_CALL_PATH}>
-              Have questions? Book a Call
-            </Link>
           </div>
         </div>
       </article>
@@ -87,7 +90,7 @@ export default function NewBeginningPage() {
       <HealingJourneySection />
 
       {/* Truths + photo */}
-      <section className="nb-split nb-split-landscape">
+      <section className="nb-split nb-split-group">
         <div>
           <h2 className="nb-truths-heading">From Divorce to a New Beginning</h2>
           <p className="nb-truths-intro">
@@ -99,7 +102,7 @@ export default function NewBeginningPage() {
             ))}
           </ul>
         </div>
-        <img className="nb-portrait nb-portrait-sunset" src={sunsetSistersImage} alt="Four women sitting together on a beach at sunset, making heart shapes with their hands" loading="lazy" />
+        <img className="nb-portrait nb-portrait-group" src={groupPhotoImage} alt="A group of Care2Elevate sisters smiling together in front of a waterfall on a nature outing" loading="lazy" />
       </section>
 
       <ContactCtaSection

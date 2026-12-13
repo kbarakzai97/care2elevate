@@ -112,24 +112,7 @@
 }
 
 .contact-form button {
-  align-self: flex-start;
-  min-height: 46px;
-  padding: 0 28px;
-  border: 2px solid transparent;
-  border-radius: 12px;
-  background: #E8AC4F;
-  color: #ffffff;
-  font: inherit;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
-}
-
-.contact-form button:hover:not(:disabled),
-.contact-form button:focus-visible {
-  background: #ffffff;
-  color: #E8AC4F;
-  border-color: #E8AC4F;
+  align-self: flex-end;
 }
 
 .contact-form button:disabled {

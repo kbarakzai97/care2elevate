@@ -34,7 +34,7 @@
 	font-size: clamp(1rem, 1.8vw, 1.2rem);
 	line-height: 1.75;
 	color: #3a3a3a;
-	max-width: 800px;
+	width: 100%;
 }
 
 /* ── Milestone strip ── */
@@ -57,6 +57,11 @@
 
 .os-milestone:first-child {
 	border-left: none;
+	padding-left: 0;
+}
+
+.os-milestone:last-child {
+	padding-right: 0;
 }
 
 .os-milestone-year {
@@ -160,9 +165,8 @@
 
 .os-vision-body {
 	columns: 2;
-	column-gap: clamp(32px, 5vw, 64px);
-	max-width: 960px;
-	margin: 0 auto;
+	column-gap: clamp(32px, 5vw, 72px);
+	margin: 0;
 	text-align: left;
 }
 
@@ -192,8 +196,13 @@
 		gap: 32px;
 	}
 
-	.os-milestone:nth-child(3) {
+	.os-milestone:nth-child(odd) {
 		border-left: none;
+		padding-left: 0;
+	}
+
+	.os-milestone:nth-child(even) {
+		padding-right: 0;
 	}
 
 	.os-chapter {
@@ -219,12 +228,12 @@
 		gap: 24px;
 	}
 
-	.os-milestone {
-		padding: 0 16px;
+	.os-milestone:nth-child(odd) {
+		padding-right: 16px;
 	}
 
-	.os-milestone:nth-child(odd) {
-		border-left: none;
+	.os-milestone:nth-child(even) {
+		padding-left: 16px;
 	}
 
 	.os-wide-photo img {

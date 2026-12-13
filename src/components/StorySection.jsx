@@ -16,8 +16,16 @@ export default function StorySection({
   ctaTargetId = 'services-section',
   smallImageSrc = image1,
   smallImageAlt = 'Three friends smiling and taking a selfie together',
+  smallImageCredit = {
+    label: 'Image by magnific',
+    href: 'https://www.magnific.com/free-photo/muslim-women-traveling-paris-together_24999276.htm'
+  },
   largeImageSrc = reflectionImage,
-  largeImageAlt = 'Woman resting her head on her arms in quiet reflection'
+  largeImageAlt = 'Woman resting her head on her arms in quiet reflection',
+  largeImageCredit = {
+    label: 'Image by magnific',
+    href: 'https://www.magnific.com/free-photo/medium-shot-women-with-laptop_19003392.htm'
+  }
 }) {
   return (
     <section className="story-section">
@@ -39,7 +47,29 @@ export default function StorySection({
       <div className="story-collage" data-reveal="right" data-delay="200">
         <div className="story-collage-media">
           <img className="story-collage-small" src={smallImageSrc} alt={smallImageAlt} loading="lazy" />
-          <img className="story-collage-large" src={largeImageSrc} alt={largeImageAlt} loading="lazy" />
+          {smallImageCredit && (
+            <a
+              className="story-collage-credit"
+              href={smallImageCredit.href}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {smallImageCredit.label}
+            </a>
+          )}
+          <div className="story-collage-large">
+            <img src={largeImageSrc} alt={largeImageAlt} loading="lazy" />
+            {largeImageCredit && (
+              <a
+                className="story-collage-credit story-collage-credit-large"
+                href={largeImageCredit.href}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {largeImageCredit.label}
+              </a>
+            )}
+          </div>
         </div>
       </div>
     </section>

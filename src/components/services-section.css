@@ -94,6 +94,27 @@
 	object-position: center 30%;
 }
 
+/* Attribution label in the photo's bottom-right corner (icon sits bottom-left) */
+.service-photo-credit {
+	position: absolute;
+	right: 10px;
+	bottom: 10px;
+	z-index: 1;
+	padding: 2px 8px;
+	border-radius: 999px;
+	background: rgba(0, 0, 0, 0.45);
+	color: #ffffff;
+	font-family: 'Source Sans 3', sans-serif;
+	font-size: 0.7rem;
+	text-decoration: none;
+}
+
+.service-photo-credit:hover,
+.service-photo-credit:focus-visible {
+	background: rgba(0, 0, 0, 0.65);
+	text-decoration: underline;
+}
+
 /* Service icon overlaps the bottom edge of the photo */
 .service-icon-wrap {
 	position: absolute;

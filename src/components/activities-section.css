@@ -162,6 +162,7 @@
 	text-decoration: none;
 	border-radius: 6px;
 	width: fit-content;
+	margin-left: auto;
 	transition: background 160ms ease;
 }
 
@@ -279,6 +280,27 @@
 }
 
 /* tag row sits over the photo */
+/* Attribution label in the photo's bottom-right corner (tags sit bottom-left) */
+.act-card-credit {
+	position: absolute;
+	right: 10px;
+	bottom: 12px;
+	z-index: 1;
+	padding: 2px 8px;
+	border-radius: 999px;
+	background: rgba(0, 0, 0, 0.45);
+	color: #ffffff;
+	font-family: 'Source Sans 3', sans-serif;
+	font-size: 0.7rem;
+	text-decoration: none;
+}
+
+.act-card-credit:hover,
+.act-card-credit:focus-visible {
+	background: rgba(0, 0, 0, 0.65);
+	text-decoration: underline;
+}
+
 .act-card-tags {
 	position: absolute;
 	bottom: 12px;

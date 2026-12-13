@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import safiKaskasImage from '../assets/Dr.Safi.png'
-import mariamAzimiImage from '../assets/mariam.png'
+import mariamAzimiImage from '../assets/mariam.webp'
 import basemHassanImage from '../assets/bassemhassan.png'
 import emanKaskasImage from '../assets/eman.png'
 import './board-of-advisors-section.css'
