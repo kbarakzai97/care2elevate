@@ -1,5 +1,5 @@
 import familyImage from '../assets/women-wearing-hijab-having-good-time.webp'
-import groupPhotoImage from '../assets/groupphoto.jpg'
+import sunsetSistersImage from '../assets/sisters-heart-hands-sunset.webp'
 import HealingJourneySection from './HealingJourneySection'
 import ContactCtaSection from './ContactCtaSection'
 import { DONATE_URL, REGISTER_URL } from '../constants/links'
@@ -47,14 +47,6 @@ export default function NewBeginningPage() {
       <article className="nb-featured">
         <div className="nb-featured-img">
           <img src={familyImage} alt="Women wearing hijab smiling and enjoying time together" loading="lazy" />
-          <a
-            className="nb-photo-credit"
-            href="https://www.magnific.com/free-photo/women-wearing-hijab-having-good-time_22127275.htm"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Image by magnific
-          </a>
         </div>
         <div className="nb-featured-content">
           <h2 className="nb-featured-title">6-Week Divorce Recovery Program</h2>
@@ -102,7 +94,7 @@ export default function NewBeginningPage() {
             ))}
           </ul>
         </div>
-        <img className="nb-portrait nb-portrait-group" src={groupPhotoImage} alt="A group of Care2Elevate sisters smiling together in front of a waterfall on a nature outing" loading="lazy" />
+        <img className="nb-portrait nb-portrait-group" src={sunsetSistersImage} alt="Four women sitting together on a beach at sunset, making heart shapes with their hands" loading="lazy" />
       </section>
 
       <ContactCtaSection

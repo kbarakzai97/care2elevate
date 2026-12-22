@@ -280,11 +280,11 @@
 }
 
 /* tag row sits over the photo */
-/* Attribution label in the photo's bottom-right corner (tags sit bottom-left) */
+/* Attribution label in the photo's top-right corner (tags sit bottom-left) */
 .act-card-credit {
 	position: absolute;
 	right: 10px;
-	bottom: 12px;
+	top: 10px;
 	z-index: 1;
 	padding: 2px 8px;
 	border-radius: 999px;

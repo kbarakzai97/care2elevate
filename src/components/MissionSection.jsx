@@ -1,4 +1,4 @@
-import seminoleFallsImage from '../assets/seminole-falls-group.jpg'
+import friendsTalkingImage from '../assets/islamic-women-friends-talking-having-fun.webp'
 import kayakingImage from '../assets/activity2.jpg'
 import quranCircleImage from '../assets/activity3.jpg'
 import trailHikeImage from '../assets/outdooractivity.jpg'
@@ -101,8 +101,8 @@ export default function MissionSection({
       <div className="mission-body">
         <div className="mission-photo">
           <img
-            src={seminoleFallsImage}
-            alt="A smiling group of Care2Elevate sisters and a young girl in front of Seminole Falls on a nature outing"
+            src={friendsTalkingImage}
+            alt="Three Muslim women laughing and talking together outdoors"
             loading="lazy"
           />
         </div>
