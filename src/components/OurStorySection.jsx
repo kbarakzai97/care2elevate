@@ -31,7 +31,7 @@ const milestones = [
 
 export default function OurStorySection({ id = 'our-story' }) {
   return (
-    <section id={id} className="os-page">
+    <main id={id} className="os-page">
 
       {/* Page title */}
       <div className="os-hero">
@@ -53,7 +53,7 @@ export default function OurStorySection({ id = 'our-story' }) {
         {milestones.map((m) => (
           <div key={m.title} className="os-milestone">
             <span className="os-milestone-year">{m.year}</span>
-            <h3 className="os-milestone-title">{m.title}</h3>
+            <h2 className="os-milestone-title">{m.title}</h2>
             <p className="os-milestone-desc">{m.desc}</p>
           </div>
         ))}
@@ -169,6 +169,6 @@ export default function OurStorySection({ id = 'our-story' }) {
         tone="coral"
       />
 
-    </section>
+    </main>
   )
 }

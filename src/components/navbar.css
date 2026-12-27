@@ -39,6 +39,12 @@
     text-decoration: none;
 }
 
+.nav-main {
+    display: flex;
+    flex: 1;
+    justify-content: flex-end;
+}
+
 .nav-links {
     list-style: none;
     margin: 0;
@@ -69,7 +75,19 @@
 }
 
 .nav-dropdown-trigger {
+    padding: 0;
+    border: none;
+    background: none;
+    color: inherit;
+    font: inherit;
     cursor: pointer;
+}
+
+.nav-links a:not(.nav-donate-btn):focus-visible,
+.nav-dropdown-trigger:focus-visible {
+    outline: 2px solid #3E766E;
+    outline-offset: 4px;
+    border-radius: 2px;
 }
 
 .nav-dropdown-menu {
@@ -113,7 +131,7 @@
     justify-content: center;
     padding: 9px 20px;
     border-radius: 20px;
-    background: linear-gradient(135deg, #e84c3d 0%, #c0392b 100%);
+    background: #D66252;
     color: #ffffff !important;
     font-size: 1em;
     font-weight: 800;
@@ -131,7 +149,8 @@
 }
 
 .nav-donate-btn:focus-visible {
-    outline: none;
+    outline: 3px solid #3E766E;
+    outline-offset: 3px;
 }
 
 @media (max-width: 900px) {
@@ -148,6 +167,10 @@
     .nav-logo {
         width: 168px;
         height: 72px;
+    }
+
+    .nav-main {
+        flex: 0 1 auto;
     }
 
     .nav-links {
@@ -198,6 +221,7 @@
 }
 
 @media (max-width: 768px) {
+    .nav-main,
     .nav-links {
         display: none;
     }

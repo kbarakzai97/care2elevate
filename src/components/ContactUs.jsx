@@ -55,10 +55,10 @@ export default function ContactUs() {
   }
 
   return (
-    <section id="contact-section" className="contact-page">
+    <main id="contact-section" className="contact-page">
       <div className="contact-panel" aria-labelledby="contact-title">
         <div className="contact-intro">
-          <h2 id="contact-title">Contact Us</h2>
+          <h1 id="contact-title">Contact Us</h1>
           <p>
             Share what’s on your mind. Your message will be sent directly to
             the Care2Elevate team.
@@ -141,6 +141,6 @@ export default function ContactUs() {
           </p>
         </form>
       </div>
-    </section>
+    </main>
   )
 }

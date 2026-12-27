@@ -14,7 +14,6 @@ export default function ServicesSection({
   id = 'services-section',
   heading = 'Our Services',
   recoveryIconSrc = recoveryIcon,
-  recoveryIconAlt = 'A mother and daughter holding hands',
   recoveryPhotoSrc = recoveryPhoto,
   recoveryPhotoAlt = 'A mother in hijab sitting with her young daughter at home',
   recoveryTitle = '6 Week Recovery Program',
@@ -23,7 +22,6 @@ export default function ServicesSection({
   recoveryLinkLabel = 'Read more on our perspective',
   recoveryTo = '/new-beginning',
   coachingIconSrc = coachingIcon,
-  coachingIconAlt = 'Two women having a supportive coaching conversation',
   coachingPhotoSrc = coachingPhoto,
   coachingPhotoAlt = 'A smiling woman in hijab on a video call with a headset',
   coachingTitle = 'One on One Coaching Session',
@@ -61,7 +59,8 @@ export default function ServicesSection({
           <div className="service-media">
             <img className="service-photo" src={recoveryPhotoSrc} alt={recoveryPhotoAlt} loading="lazy" />
             <div className="service-icon-wrap">
-              <img src={recoveryIconSrc} alt={recoveryIconAlt} loading="lazy" />
+              {/* Decorative: the photo above already describes the card */}
+              <img src={recoveryIconSrc} alt="" loading="lazy" />
             </div>
           </div>
           <h3 className="service-title">{recoveryTitle}</h3>
@@ -75,7 +74,7 @@ export default function ServicesSection({
           <div className="service-media">
             <img className="service-photo" src={coachingPhotoSrc} alt={coachingPhotoAlt} loading="lazy" />
             <div className="service-icon-wrap">
-              <img src={coachingIconSrc} alt={coachingIconAlt} loading="lazy" />
+              <img src={coachingIconSrc} alt="" loading="lazy" />
             </div>
           </div>
           <h3 className="service-title">{coachingTitle}</h3>

@@ -135,7 +135,7 @@ export default function BoardOfAdvisorsSection({ id = 'board-of-advisors' }) {
             onClick={() => setSelectedAdvisor(featured)}
             aria-haspopup="dialog"
           >
-            Read full bio →
+            Read full bio<span className="visually-hidden"> of {featured.name}</span> <span aria-hidden="true">→</span>
           </button>
         </div>
       </article>
@@ -169,7 +169,7 @@ export default function BoardOfAdvisorsSection({ id = 'board-of-advisors' }) {
                   onClick={() => setSelectedAdvisor(advisor)}
                   aria-haspopup="dialog"
                 >
-                  Read bio <span aria-hidden="true">→</span>
+                  Read bio<span className="visually-hidden"> of {advisor.name}</span> <span aria-hidden="true">→</span>
                 </button>
               </div>
             </article>

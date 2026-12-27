@@ -8,6 +8,7 @@ export default function WhatsAppFAB() {
   const href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(WA_MESSAGE)}`
 
   return (
+    <aside aria-label="WhatsApp chat">
     <a
       className="wa-fab"
       href={href}
@@ -26,5 +27,6 @@ export default function WhatsAppFAB() {
         />
       </svg>
 </a>
+    </aside>
   )
 }

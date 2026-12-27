@@ -24,7 +24,20 @@ export default function Navbar() {
     const headerRef = useRef(null)
     const location = useLocation()
 
+    const aboutTriggerRef = useRef(null)
     const closeAboutDropdown = () => setIsAboutOpen(false)
+
+    // Keyboard support for the About Us dropdown: Escape closes it and returns focus to the button
+    const handleAboutKeyDown = (event) => {
+        if (event.key === 'Escape' && isAboutOpen) {
+            setIsAboutOpen(false)
+            aboutTriggerRef.current?.focus()
+        }
+    }
+    // Close it once focus moves outside the dropdown (e.g. tabbing past the last link)
+    const handleAboutBlur = (event) => {
+        if (!event.currentTarget.contains(event.relatedTarget)) setIsAboutOpen(false)
+    }
     const closeMobileMenu = () => setIsMobileMenuOpen(false)
 
     // Close the mobile menu whenever the route changes
@@ -59,19 +72,26 @@ export default function Navbar() {
       <Link className="nav-logo-link" to="/">
         <img className="nav-logo" src={logo} alt="Care2Elevate Logo" />
       </Link>
+      <nav className="nav-main" aria-label="Main">
       <ul className="nav-links">
         <li
           className="nav-dropdown"
           onMouseEnter={() => setIsAboutOpen(true)}
           onMouseLeave={() => setIsAboutOpen(false)}
+          onKeyDown={handleAboutKeyDown}
+          onBlur={handleAboutBlur}
         >
-          <span
+          <button
+            type="button"
+            ref={aboutTriggerRef}
             className="nav-dropdown-trigger"
+            aria-expanded={isAboutOpen}
+            aria-controls="about-us-menu"
             onClick={() => setIsAboutOpen((open) => !open)}
           >
             About Us
-          </span>
-          <ul className={`nav-dropdown-menu${isAboutOpen ? ' nav-dropdown-menu-open' : ''}`}>
+          </button>
+          <ul id="about-us-menu" className={`nav-dropdown-menu${isAboutOpen ? ' nav-dropdown-menu-open' : ''}`}>
             {aboutLinks.map((link) => (
               <li key={link.to}><Link to={link.to} onClick={closeAboutDropdown}>{link.label}</Link></li>
             ))}
@@ -91,6 +111,7 @@ export default function Navbar() {
           </a>
         </li>
       </ul>
+      </nav>
       <button
         type="button"
         className={`nav-hamburger${isMobileMenuOpen ? ' nav-hamburger-open' : ''}`}

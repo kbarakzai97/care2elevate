@@ -4,6 +4,7 @@ import './App.css'
 import Navbar from './components/navbar'
 import Footer from './components/Footer'
 import WhatsAppFAB from './components/WhatsAppFAB'
+import RouteAnnouncer from './components/RouteAnnouncer'
 
 // Home page components — loaded eagerly (always needed on first visit)
 import HeroSection from './components/HeroSection'
@@ -71,6 +72,7 @@ function HomePage() {
 function App() {
   return (
     <BrowserRouter basename={import.meta.env.BASE_URL}>
+      <RouteAnnouncer />
       <Navbar />
       <Suspense fallback={<div style={{display:'flex',justifyContent:'center',alignItems:'center',minHeight:'60vh'}}><div style={{width:36,height:36,border:'4px solid #f3e8e2',borderTop:'4px solid #D66252',borderRadius:'50%',animation:'spin 0.7s linear infinite'}} /><style>{'@keyframes spin{to{transform:rotate(360deg)}}'}</style></div>}>
         <Routes>
