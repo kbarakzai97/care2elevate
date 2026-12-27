@@ -18,7 +18,7 @@
 
 .opportunity-heading h2 {
 	margin: 0;
-	color: #3E766E;
+	color: #00786e;
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(1.65rem, 3vw, 2.5rem);
 	font-weight: 400;
@@ -28,8 +28,8 @@
 .opportunity-stats {
 	display: grid;
 	grid-template-columns: repeat(3, minmax(0, 1fr));
-	border-top: 1px solid rgba(62, 118, 110, 0.35);
-	border-bottom: 1px solid rgba(62, 118, 110, 0.35);
+	border-top: 1px solid rgba(0, 120, 110, 0.35);
+	border-bottom: 1px solid rgba(0, 120, 110, 0.35);
 }
 
 .opportunity-stat {
@@ -42,12 +42,12 @@
 }
 
 .opportunity-stat + .opportunity-stat {
-	border-left: 1px solid rgba(62, 118, 110, 0.25);
+	border-left: 1px solid rgba(0, 120, 110, 0.25);
 }
 
 .opportunity-stat-value {
 	margin: 0;
-	color: #3E766E;
+	color: #00786e;
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(2rem, 4vw, 3.3rem);
 	font-weight: 700;
@@ -63,7 +63,7 @@
 
 .opportunity-stat-source {
 	margin: 8px 0 0;
-	color: #3E766E;
+	color: #00786e;
 	font-size: 0.72rem;
 	font-weight: 700;
 }
@@ -79,7 +79,7 @@
 	}
 
 	.opportunity-stat + .opportunity-stat {
-		border-top: 1px solid rgba(62, 118, 110, 0.25);
+		border-top: 1px solid rgba(0, 120, 110, 0.25);
 		border-left: 0;
 	}
 }

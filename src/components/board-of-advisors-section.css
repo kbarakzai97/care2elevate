@@ -7,7 +7,7 @@
 	position: relative;
 	width: min(880px, calc(100% - 2 * clamp(24px, 7vw, 88px)));
 	margin: 48px auto 0;
-	background: #3E766E;
+	background: #00786e;
 	border-radius: 24px;
 	overflow: hidden;
 	display: grid;
@@ -74,7 +74,7 @@
 	font-weight: 700;
 	letter-spacing: .12em;
 	text-transform: uppercase;
-	color: #E8AC4F;
+	color: #ffffff;
 }
 
 .wwa-featured-name {
@@ -99,8 +99,8 @@
 .wwa-featured-btn {
 	align-self: flex-start;
 	margin-top: 8px;
-	background: #D66252;
-	color: #fff;
+	background: #f0564b;
+	color: #20231f;
 	font-family: 'Source Sans 3', sans-serif;
 	font-size: .9rem;
 	font-weight: 600;
@@ -125,7 +125,7 @@
 	font-size: .72rem;
 	letter-spacing: .12em;
 	text-transform: uppercase;
-	color: #3E766E;
+	color: #00786e;
 	margin-bottom: 28px;
 }
 
@@ -148,7 +148,7 @@
 
 .wwa-team-card:hover {
 	transform: translateY(-3px);
-	box-shadow: 0 12px 32px rgba(62, 118, 110, .1);
+	box-shadow: 0 12px 32px rgba(0, 120, 110, .1);
 }
 
 .wwa-team-photo {
@@ -176,7 +176,7 @@
 	align-items: center;
 	justify-content: center;
 	background: var(--bg, #E3ECE4);
-	color: var(--accent, #3E766E);
+	color: var(--accent, #00786e);
 	font-family: 'Capriola', sans-serif;
 	font-size: 2.4rem;
 	font-weight: 400;
@@ -207,7 +207,7 @@
 	font-weight: 700;
 	letter-spacing: .1em;
 	text-transform: uppercase;
-	color: #D66252;
+	color: #00786e;
 }
 
 .wwa-team-excerpt {
@@ -228,7 +228,7 @@
 	font-family: 'Source Sans 3', sans-serif;
 	font-size: .83rem;
 	font-weight: 700;
-	color: var(--accent, #3E766E);
+	color: var(--accent, #00786e);
 	cursor: pointer;
 	display: inline-flex;
 	align-items: center;
@@ -283,7 +283,7 @@
 	align-items: center;
 	justify-content: center;
 	background: var(--bg, #E3ECE4);
-	color: var(--accent, #3E766E);
+	color: var(--accent, #00786e);
 	font-family: 'Capriola', sans-serif;
 	font-size: 2.4rem;
 	font-weight: 400;
@@ -295,7 +295,7 @@
 	font-family: 'Capriola', sans-serif;
 	font-size: 1.4rem;
 	font-weight: 400;
-	color: #3E766E;
+	color: #00786e;
 	line-height: 1.2;
 }
 
@@ -306,7 +306,7 @@
 	font-weight: 700;
 	letter-spacing: .06em;
 	text-transform: uppercase;
-	color: #888;
+	color: #555;
 }
 
 .board-paragraph {
@@ -322,7 +322,7 @@
 }
 
 .board-paragraph a {
-	color: #D66252;
+	color: #00786e;
 	font-weight: 700;
 	text-decoration: underline;
 	text-underline-offset: 3px;
@@ -337,7 +337,7 @@
 	border: none;
 	border-radius: 50%;
 	background: #F6F1EA;
-	color: #3E766E;
+	color: #00786e;
 	font-size: 1.6rem;
 	line-height: 1;
 	cursor: pointer;

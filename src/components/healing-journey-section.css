@@ -10,7 +10,7 @@
 
 .healing-journey-heading h2 {
 	margin: 0;
-	color: #3E766E;
+	color: #00786e;
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(1.65rem, 3vw, 2.5rem);
 	font-weight: 400;
@@ -60,7 +60,7 @@
 	/* span the column plus the grid gap so segments join up */
 	width: calc(100% + 12px);
 	height: 2px;
-	background: #3E766E;
+	background: #00786e;
 	z-index: 0;
 }
 
@@ -77,7 +77,7 @@
 	align-items: center;
 	justify-content: center;
 	border-radius: 50%;
-	background: #3E766E;
+	background: #00786e;
 	color: #fff;
 	font-family: 'Capriola', sans-serif;
 	font-size: 1.3rem;
@@ -88,12 +88,12 @@
 	width: 0;
 	height: 36px;
 	margin-top: 8px;
-	border-left: 2px dashed #3E766E;
+	border-left: 2px dashed #00786e;
 }
 
 .healing-timeline-week {
 	margin: 10px 0 2px;
-	color: #3E766E;
+	color: #00786e;
 	font-size: 0.78rem;
 	font-weight: 700;
 	letter-spacing: 0.06em;

@@ -5,7 +5,7 @@
 
 .services-heading {
 	margin: 0 0 40px;
-	color: #3E766E;
+	color: #00786e;
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(1.9rem, 3.2vw, 2.4rem);
 	font-weight: 400;
@@ -25,9 +25,9 @@
 	width: 40px;
 	height: 40px;
 	border-radius: 50%;
-	border: 2px solid #3E766E;
+	border: 2px solid #00786e;
 	background: #ffffff;
-	color: #3E766E;
+	color: #00786e;
 	font-size: 1.1rem;
 	cursor: pointer;
 	display: flex;
@@ -38,7 +38,7 @@
 }
 
 .services-arrow:hover {
-	background: #3E766E;
+	background: #00786e;
 	color: #ffffff;
 }
 
@@ -53,7 +53,7 @@
 }
 
 .services-grid:focus-visible {
-	outline: 2px solid #3E766E;
+	outline: 2px solid #00786e;
 	outline-offset: 4px;
 }
 
@@ -117,7 +117,7 @@
 
 .service-title {
 	margin: 0;
-	color: #3E766E;
+	color: #00786e;
 	font-family: 'Capriola', sans-serif;
 	font-size: 1.25rem;
 	font-weight: 400;
@@ -140,13 +140,13 @@
 	font-size: 0.94rem;
 	font-style: italic;
 	line-height: 1.5;
-	border-left: 2px solid #D66252;
+	border-left: 2px solid #f0564b;
 }
 
 .program-link {
 	margin-top: auto;
 	padding-top: 8px;
-	color: #3E766E;
+	color: #00786e;
 	font-size: 0.85rem;
 	font-weight: 700;
 	letter-spacing: 0.04em;
@@ -160,7 +160,7 @@
 	margin-top: 4px;
 	padding: 4px 10px;
 	background: #E3ECE4;
-	color: #3E766E;
+	color: #2f4f49;
 	font-family: 'Source Sans 3', sans-serif;
 	font-size: 0.75rem;
 	font-weight: 700;

@@ -15,7 +15,7 @@
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(2.6rem, 5.5vw, 4.2rem);
 	font-weight: 400;
-	color: #3E766E;
+	color: #00786e;
 	line-height: 1;
 }
 
@@ -78,7 +78,7 @@
 	align-items: center;
 	gap: 4px;
 	background: #E3ECE4;
-	color: #3E766E;
+	color: #00786e;
 	font-size: 0.72rem;
 	font-weight: 700;
 	letter-spacing: 0.08em;
@@ -93,7 +93,7 @@
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(1.4rem, 2.4vw, 1.9rem);
 	font-weight: 400;
-	color: #3E766E;
+	color: #00786e;
 	line-height: 1.25;
 }
 
@@ -128,13 +128,13 @@
 	width: 7px;
 	height: 7px;
 	border-radius: 50%;
-	background: #D66252;
+	background: #f0564b;
 	flex-shrink: 0;
 }
 
 .act-schedule-day {
 	font-weight: 600;
-	color: #3E766E;
+	color: #00786e;
 	min-width: 84px;
 }
 
@@ -154,7 +154,7 @@
 	align-items: center;
 	gap: 6px;
 	padding: 11px 26px;
-	background: #3E766E;
+	background: #00786e;
 	color: #ffffff;
 	font-family: 'Capriola', sans-serif;
 	font-size: 0.88rem;
@@ -171,7 +171,7 @@
 }
 
 .act-btn-primary:focus-visible {
-	outline: 2px solid #3E766E;
+	outline: 2px solid #00786e;
 	outline-offset: 3px;
 }
 
@@ -219,7 +219,7 @@
 	border-radius: 50%;
 	border: 1px solid #E3ECE4;
 	background: #ffffff;
-	color: #3E766E;
+	color: #00786e;
 	font-size: 1.8rem;
 	line-height: 1;
 	padding: 0 0 4px;
@@ -237,12 +237,12 @@
 }
 
 .act-carousel-btn:hover:not(:disabled) {
-	background: #3E766E;
+	background: #00786e;
 	color: #ffffff;
 }
 
 .act-carousel-btn:focus-visible {
-	outline: 2px solid #3E766E;
+	outline: 2px solid #00786e;
 	outline-offset: 3px;
 }
 
@@ -323,7 +323,7 @@
 }
 
 .act-card-tag--region {
-	background: rgba(232, 172, 79, 0.92);
+	background: rgba(250, 170, 53, 0.92);
 	color: #5a3a00;
 }
 
@@ -340,7 +340,7 @@
 	font-family: 'Capriola', sans-serif;
 	font-size: 1.08rem;
 	font-weight: 400;
-	color: #3E766E;
+	color: #00786e;
 	line-height: 1.3;
 }
 
@@ -354,7 +354,7 @@
 
 .act-card-link {
 	margin-top: 2px;
-	color: #3E766E;
+	color: #00786e;
 	font-size: 0.8rem;
 	font-weight: 700;
 	letter-spacing: 0.05em;
@@ -364,7 +364,7 @@
 }
 
 .act-card-link:focus-visible {
-	outline: 2px solid #3E766E;
+	outline: 2px solid #00786e;
 	outline-offset: 3px;
 }
 

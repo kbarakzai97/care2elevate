@@ -17,7 +17,7 @@
     position: relative;
     z-index: 30;
     background-color: #FAECE1;
-    color: #D66252;
+    color: #00786e;
     height: 76px;
     font-family: 'Source Sans 3', sans-serif;
     margin: 0 auto;
@@ -67,7 +67,10 @@
 .nav-links > li > a:focus-visible,
 .nav-dropdown:hover > .nav-dropdown-trigger,
 .nav-dropdown:focus-within > .nav-dropdown-trigger {
-    color: #3E766E;
+    color: #00786e;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+    text-decoration-thickness: 2px;
 }
 
 .nav-dropdown {
@@ -85,7 +88,7 @@
 
 .nav-links a:not(.nav-donate-btn):focus-visible,
 .nav-dropdown-trigger:focus-visible {
-    outline: 2px solid #3E766E;
+    outline: 2px solid #00786e;
     outline-offset: 4px;
     border-radius: 2px;
 }
@@ -114,7 +117,7 @@
 .nav-dropdown-menu a {
     display: block;
     padding: 10px 18px;
-    color: #D66252;
+    color: #00786e;
     font-size: 16px;
     white-space: nowrap;
 }
@@ -122,7 +125,7 @@
 .nav-dropdown-menu a:hover,
 .nav-dropdown-menu a:focus-visible {
     background: #FBE1D8;
-    color: #D66252;
+    color: #00786e;
 }
 
 .nav-donate-btn {
@@ -131,8 +134,8 @@
     justify-content: center;
     padding: 9px 20px;
     border-radius: 20px;
-    background: #D66252;
-    color: #ffffff !important;
+    background: #f0564b;
+    color: #20231f !important;
     font-size: 1em;
     font-weight: 800;
     line-height: 1.2;
@@ -149,7 +152,7 @@
 }
 
 .nav-donate-btn:focus-visible {
-    outline: 3px solid #3E766E;
+    outline: 3px solid #00786e;
     outline-offset: 3px;
 }
 
@@ -243,7 +246,7 @@
     }
 
     .nav-hamburger:focus-visible {
-        outline: 2px solid #3E766E;
+        outline: 2px solid #00786e;
         outline-offset: 2px;
     }
 
@@ -252,7 +255,7 @@
         width: 100%;
         height: 3px;
         border-radius: 2px;
-        background-color: #D66252;
+        background-color: #f0564b;
         transition: transform 200ms ease, opacity 200ms ease;
     }
 
@@ -304,8 +307,8 @@
     .nav-mobile-link {
         display: block;
         padding: 12px 4px;
-        border-bottom: 1px solid rgba(214, 98, 82, 0.2);
-        color: #D66252;
+        border-bottom: 1px solid rgba(240, 86, 75, 0.2);
+        color: #00786e;
         font-size: 18px;
         font-weight: 600;
         text-decoration: none;
@@ -313,7 +316,7 @@
 
     .nav-mobile-link:hover,
     .nav-mobile-link:focus-visible {
-        color: #3E766E;
+        color: #00786e;
     }
 
     /* Long menus scroll instead of running off short screens */
@@ -326,7 +329,7 @@
     .nav-mobile-group-label {
         display: block;
         padding: 12px 4px 4px;
-        color: #3E766E;
+        color: #00786e;
         font-size: 13px;
         font-weight: 700;
         letter-spacing: 0.08em;

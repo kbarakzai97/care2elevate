@@ -13,7 +13,7 @@
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(2.6rem, 5.5vw, 4.2rem);
 	font-weight: 400;
-	color: #3E766E;
+	color: #00786e;
 	line-height: 1;
 }
 
@@ -21,7 +21,7 @@
 .nb-featured {
 	--nb-gutter: max(clamp(24px, 7vw, 88px), calc((100vw - 1120px) / 2));
 	margin: 48px 0 0;
-	background: #3E766E;
+	background: #00786e;
 	overflow: hidden;
 	display: grid;
 	grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
@@ -71,7 +71,7 @@
 	margin: 0;
 	font-size: .92rem;
 	line-height: 1.72;
-	color: rgba(255, 255, 255, .75);
+	color: rgba(255, 255, 255, .92);
 	font-family: 'Source Sans 3', sans-serif;
 }
 
@@ -100,7 +100,7 @@
 	width: 18px;
 	height: 18px;
 	margin-top: 2px;
-	fill: #E8AC4F;
+	fill: #faaa35;
 }
 
 /* ── Truths + portrait split ── */
@@ -114,7 +114,7 @@
 
 .nb-truths-heading {
 	margin: 0 0 12px;
-	color: #D66252;
+	color: #f0564b;
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(1.7rem, 3.2vw, 2.3rem);
 	font-weight: 400;
@@ -145,7 +145,7 @@
 }
 
 .nb-truths li::marker {
-	color: #D66252;
+	color: #f0564b;
 }
 
 .nb-portrait {

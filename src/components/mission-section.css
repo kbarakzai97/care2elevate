@@ -16,7 +16,7 @@
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(2.6rem, 5.5vw, 4.2rem);
 	font-weight: 400;
-	color: #3E766E;
+	color: #00786e;
 	line-height: 1;
 }
 
@@ -26,7 +26,7 @@
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(1.5rem, 2.6vw, 2rem);
 	font-weight: 400;
-	color: #3E766E;
+	color: #00786e;
 	line-height: 1.25;
 }
 
@@ -48,7 +48,7 @@
 	font-family: 'Capriola', sans-serif;
 	font-size: 1.1rem;
 	line-height: 1.6;
-	color: #D66252;
+	color: #00786e;
 }
 
 /* ── Intro ── */
@@ -71,7 +71,7 @@
 	font-weight: 700;
 	letter-spacing: .14em;
 	text-transform: uppercase;
-	color: #D66252;
+	color: #00786e;
 }
 
 .mission-eyebrow::before,
@@ -88,7 +88,7 @@
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(1.6rem, 3.2vw, 2.4rem);
 	font-weight: 400;
-	color: #3E766E;
+	color: #00786e;
 	line-height: 1.3;
 }
 
@@ -133,11 +133,11 @@
 .mission-statement {
 	margin: 0;
 	padding-left: 20px;
-	border-left: 3px solid #D66252;
+	border-left: 3px solid #f0564b;
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(1.05rem, 1.7vw, 1.2rem);
 	line-height: 1.65;
-	color: #3E766E;
+	color: #00786e;
 }
 
 /* ── Full-width bands ── */
@@ -217,7 +217,7 @@
 	font-weight: 600;
 	font-style: italic;
 	line-height: 1.55;
-	color: #D66252;
+	color: #00786e;
 }
 
 .mission-pillar-text {
@@ -243,7 +243,7 @@
 	font-size: clamp(1.2rem, 2.2vw, 1.5rem);
 	font-style: italic;
 	line-height: 1.5;
-	color: #3E766E;
+	color: #00786e;
 }
 
 .mission-verse cite {
@@ -254,7 +254,7 @@
 	font-weight: 700;
 	font-style: normal;
 	letter-spacing: .06em;
-	color: #D66252;
+	color: #00786e;
 }
 
 /* ── Explore topics ── */
@@ -282,7 +282,7 @@
 	width: 20px;
 	height: 20px;
 	margin-top: 3px;
-	fill: #3E766E;
+	fill: #00786e;
 }
 
 /* ── Closing — inset teal card with a softer panel ── */
@@ -293,7 +293,7 @@
 .mission-closing-card {
 	position: relative;
 	overflow: hidden;
-	background: #3E766E;
+	background: #00786e;
 	border-radius: 28px;
 	padding: 64px;
 	display: grid;
@@ -387,8 +387,8 @@
 	width: 12px;
 	height: 12px;
 	border-radius: 50%;
-	background: #D66252;
-	box-shadow: 0 0 0 5px rgba(214, 98, 82, .3);
+	background: #f0564b;
+	box-shadow: 0 0 0 5px rgba(240, 86, 75, .3);
 }
 
 .mission-closing-welcome {

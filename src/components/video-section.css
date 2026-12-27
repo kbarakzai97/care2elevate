@@ -1,5 +1,5 @@
 .video-section {
-  background: #3E766E;
+  background: #00786e;
   padding: 72px clamp(24px, 7vw, 88px);
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -90,7 +90,7 @@
   width: 68px;
   height: 68px;
   border-radius: 50%;
-  background: #3E766E;
+  background: #00786e;
   border: none;
   cursor: pointer;
   display: flex;

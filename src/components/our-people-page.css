@@ -16,7 +16,7 @@
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(2.6rem, 5.5vw, 4.2rem);
 	font-weight: 400;
-	color: #3E766E;
+	color: #00786e;
 	line-height: 1;
 }
 
@@ -35,7 +35,7 @@
 	border: none;
 	border-radius: 999px;
 	background: transparent;
-	color: #3E766E;
+	color: #00786e;
 	font-family: 'Source Sans 3', sans-serif;
 	font-size: 1rem;
 	font-weight: 700;
@@ -44,17 +44,17 @@
 }
 
 .people-tab:hover {
-	background: rgba(62, 118, 110, 0.12);
+	background: rgba(0, 120, 110, 0.12);
 }
 
 .people-tab-active,
 .people-tab-active:hover {
-	background: #3E766E;
+	background: #00786e;
 	color: #ffffff;
 }
 
 .people-tab:focus-visible {
-	outline: 2px solid #D66252;
+	outline: 2px solid #f0564b;
 	outline-offset: 2px;
 }
 

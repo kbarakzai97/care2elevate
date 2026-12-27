@@ -13,7 +13,7 @@
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(2.6rem, 5.5vw, 4.2rem);
 	font-weight: 400;
-	color: #3E766E;
+	color: #00786e;
 	line-height: 1;
 }
 
@@ -63,8 +63,8 @@
 .resources-featured-btn {
 	align-self: flex-start;
 	margin-top: 8px;
-	background: #D66252;
-	color: #fff;
+	background: #f0564b;
+	color: #20231f;
 	font-family: 'Source Sans 3', sans-serif;
 	font-size: .9rem;
 	font-weight: 600;
@@ -106,7 +106,7 @@
 	font-weight: 400;
 	letter-spacing: .1em;
 	text-transform: uppercase;
-	color: #3E766E;
+	color: #00786e;
 }
 
 /* ── Card grid ── */
@@ -118,7 +118,7 @@
 
 /* ── Individual cards ── */
 .resources-page-card {
-	--resource-accent: #3E766E;
+	--resource-accent: #00786e;
 	display: flex;
 	flex-direction: column;
 	align-items: flex-start;
@@ -132,10 +132,10 @@
 
 .resources-page-card:hover {
 	transform: translateY(-2px);
-	box-shadow: 0 10px 28px rgba(62, 118, 110, .1);
+	box-shadow: 0 10px 28px rgba(0, 120, 110, .1);
 }
 
-.resources-page-card-sage  { --resource-accent: #3E766E; }
+.resources-page-card-sage  { --resource-accent: #00786e; }
 .resources-page-card-purple { --resource-accent: #7B4A9F; }
 .resources-page-card-teal  { --resource-accent: #2a7a8a; }
 
@@ -190,7 +190,7 @@
 }
 
 .resources-page-link:focus-visible {
-	outline: 3px solid #3E766E;
+	outline: 3px solid #00786e;
 	outline-offset: 3px;
 }
 

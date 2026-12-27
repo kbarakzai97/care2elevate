@@ -17,25 +17,27 @@
 }
 
 .home-cta-primary {
-	background: #D66252;
+	background: #f0564b;
+	color: #20231f;
 }
 
 .home-cta-primary:hover,
 .home-cta-primary:focus-visible {
 	background: #FAEDE2;
-	color: #D66252;
-	border-color: #D66252;
+	color: #00786e;
+	border-color: #f0564b;
 }
 
 .home-cta-secondary {
-	background: #E8AC4F;
+	background: #faaa35;
+	color: #2f4f49;
 }
 
 .home-cta-secondary:hover,
 .home-cta-secondary:focus-visible {
 	background: #ffffff;
-	color: #E8AC4F;
-	border-color: #E8AC4F;
+	color: #2f4f49;
+	border-color: #faaa35;
 }
 
 .story-section {

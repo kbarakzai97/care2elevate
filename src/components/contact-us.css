@@ -18,7 +18,7 @@
 
 .contact-intro h1 {
   margin: 0;
-  color: #3E766E;
+  color: #00786e;
   font-family: 'Capriola', sans-serif;
   font-size: clamp(2rem, 3.6vw, 2.6rem);
   font-weight: 400;
@@ -48,7 +48,7 @@
   width: calc(100% - 20px);
   aspect-ratio: 1 / 1;
   border-radius: 50%;
-  background: #D66252;
+  background: #f0564b;
 }
 
 .contact-media img {
@@ -83,7 +83,7 @@
 
 .contact-form label {
   margin: 0 0 6px;
-  color: #3E766E;
+  color: #00786e;
   font-size: 0.95rem;
   font-weight: 600;
 }
@@ -93,7 +93,7 @@
   width: 100%;
   margin: 0 0 18px;
   padding: 11px 14px;
-  border: 1px solid rgba(62, 118, 110, 0.3);
+  border: 1px solid rgba(0, 120, 110, 0.3);
   border-radius: 8px;
   background: #ffffff;
   color: #262925;
@@ -107,8 +107,8 @@
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-  outline: 3px solid rgba(214, 98, 82, 0.2);
-  border-color: #D66252;
+  outline: 3px solid rgba(240, 86, 75, 0.2);
+  border-color: #f0564b;
 }
 
 .contact-form button {
@@ -123,7 +123,7 @@
 .contact-status {
   min-height: 1.5em;
   margin: 12px 0 0;
-  color: #3E766E;
+  color: #00786e;
   line-height: 1.5;
 }
 

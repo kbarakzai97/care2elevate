@@ -1,6 +1,6 @@
 .footer {
 	background: #FAECE1;
-	color: #D66252;
+	color: #00786e;
 	font-family: 'Source Sans 3', sans-serif;
 }
 
@@ -35,7 +35,7 @@
 }
 
 .footer-list a {
-	color: #D66252;
+	color: #00786e;
 	font-size: 0.92rem;
 	text-decoration: none;
 	transition: color 180ms ease;
@@ -43,7 +43,7 @@
 
 .footer-list a:hover,
 .footer-list a:focus-visible {
-	color: #3E766E;
+	color: #00786e;
 	text-decoration: underline;
 	text-underline-offset: 3px;
 }
@@ -56,8 +56,8 @@
 	max-width: 1200px;
 	margin: 0 auto;
 	padding: 14px clamp(24px, 6vw, 88px) 18px;
-	border-top: 1px solid rgba(214, 98, 82, 0.2);
-	color: #3E766E;
+	border-top: 1px solid rgba(240, 86, 75, 0.2);
+	color: #00786e;
 	font-size: 0.8rem;
 	text-align: center;
 }

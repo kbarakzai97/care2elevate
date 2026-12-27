@@ -12,7 +12,7 @@
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(1.5rem, 2.8vw, 2.1rem);
 	font-weight: 400;
-	color: #3E766E;
+	color: #00786e;
 	line-height: 1.25;
 }
 
@@ -46,7 +46,7 @@
 	width: 8px;
 	height: 8px;
 	border-radius: 50%;
-	background: #D66252;
+	background: #f0564b;
 	margin-top: 7px;
 	flex-shrink: 0;
 }
@@ -55,7 +55,7 @@
 	grid-column: 1 / -1;
 	margin: 0;
 	padding-top: 24px;
-	border-top: 1px solid rgba(62, 118, 110, 0.2);
+	border-top: 1px solid rgba(0, 120, 110, 0.2);
 	font-size: 0.95rem;
 	line-height: 1.7;
 	color: #5a3a00;
