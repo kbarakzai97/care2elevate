@@ -4,9 +4,14 @@ import contactImage from '../assets/contact-headset-background.webp'
 import './contact-us.css'
 
 /**
- * Contact form endpoint for Formsubmit.co
+ * Contact form endpoint for FormSubmit (formsubmit.co).
+ * FORMSUBMIT_ID ends up in the public JavaScript, so a plain email address here
+ * can be harvested by spam bots. Replace it with the random alias FormSubmit
+ * shows after the form is activated (it looks like 'a1b2c3d4e5...'), and the
+ * real inbox address stays private while messages still arrive there.
  */
-const contactEndpoint = 'https://formsubmit.co/ajax/care2elevate@gmail.com' 
+const FORMSUBMIT_ID = 'care2elevate@gmail.com'
+const contactEndpoint = `https://formsubmit.co/ajax/${FORMSUBMIT_ID}`
 
 export default function ContactUs() {
   const [firstName, setFirstName] = useState('')
@@ -17,9 +22,20 @@ export default function ContactUs() {
   const [subject, setSubject] = useState(() => (searchParams.get('subject') || '').slice(0, 50))
   const [message, setMessage] = useState('')
   const [status, setStatus] = useState('idle')
+  // Honeypot: hidden from people, but spam bots fill in every field they find.
+  // FormSubmit discards any submission where _honey has a value.
+  const [honey, setHoney] = useState('')
 
   async function handleSubmit(event) {
     event.preventDefault()
+
+    // A filled honeypot means a bot: skip sending, but show the normal success
+    // message so it gets no signal that it was caught
+    if (honey) {
+      setStatus('sent')
+      return
+    }
+
     setStatus('sending')
 
     try {
@@ -35,6 +51,7 @@ export default function ContactUs() {
           lastName,
           email,
           message,
+          _honey: honey,
         }),
       })
       const result = await response.json()
@@ -132,6 +149,19 @@ export default function ContactUs() {
             maxLength={2000}
             required
           />
+          {/* Honeypot field: kept off-screen and out of the tab order and accessibility tree */}
+          <div className="contact-honeypot" aria-hidden="true">
+            <label htmlFor="contact-website">Leave this field empty</label>
+            <input
+              id="contact-website"
+              name="_honey"
+              type="text"
+              value={honey}
+              onChange={(event) => setHoney(event.target.value)}
+              tabIndex={-1}
+              autoComplete="off"
+            />
+          </div>
           <button type="submit" className="home-cta home-cta-secondary" disabled={status === 'sending'}>
             {status === 'sending' ? 'Sending…' : 'Send Message'}
           </button>
