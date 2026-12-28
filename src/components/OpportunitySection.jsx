@@ -20,7 +20,7 @@ const defaultStats = [
 
 export default function OpportunitySection({
   headingId = 'opportunity-title',
-  title = 'Muslim divorce rates are rising. Support systems have not kept pace.',
+  title = 'More sisters are walking through divorce. Too few have a place to heal.',
   description = 'Care2Elevate brings Islamic faith, emotional healing, and structured online support together for divorced Muslim women.',
   stats = defaultStats
 }) {

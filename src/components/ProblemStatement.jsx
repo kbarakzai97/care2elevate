@@ -5,7 +5,7 @@ import './problem-statement.css'
 const challenges = [
   'Cultural stigma that labels divorced women/men as failures or burdens.',
   'Social isolation due to community discomfort with addressing divorce openly.',
-  'Emotional grief suppression from religious guilt or misinterpretation of patience and perseverance.',
+  'Feeling pressure to hide grief, or that sadness means weak faith.',
   'Limited access to post-divorce resources tailored to Islamic values and emotional wellbeing.',
 ]
 

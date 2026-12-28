@@ -60,7 +60,7 @@ export default function ServicesSection({
             <img className="service-photo" src={recoveryPhotoSrc} alt={recoveryPhotoAlt} loading="lazy" />
             <div className="service-icon-wrap">
               {/* Decorative: the photo above already describes the card */}
-              <img src={recoveryIconSrc} alt="" loading="lazy" />
+              <img src={recoveryIconSrc} alt="" width="56" height="56" loading="lazy" />
             </div>
           </div>
           <h3 className="service-title">{recoveryTitle}</h3>
@@ -74,7 +74,7 @@ export default function ServicesSection({
           <div className="service-media">
             <img className="service-photo" src={coachingPhotoSrc} alt={coachingPhotoAlt} loading="lazy" />
             <div className="service-icon-wrap">
-              <img src={coachingIconSrc} alt="" loading="lazy" />
+              <img src={coachingIconSrc} alt="" width="56" height="56" loading="lazy" />
             </div>
           </div>
           <h3 className="service-title">{coachingTitle}</h3>

@@ -66,7 +66,7 @@ export default function ValuesSection({
               </div>
               <article className={`value-card ${value.cardClass} value-col-${index + 1} ${photoOnTop ? 'value-row-bottom' : 'value-row-top'}`}>
                 <div className="value-icon-circle">
-                  <img className="value-icon-img" src={value.icon} alt="" />
+                  <img className="value-icon-img" src={value.icon} alt="" width="56" height="56" />
                 </div>
                 <h3 className="value-title">{value.title}</h3>
                 <span className="value-underline"></span>

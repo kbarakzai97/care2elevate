@@ -6,7 +6,7 @@
 	display: flex;
 	flex-direction: column;
 	align-items: center;
-	gap: 28px;
+	gap: clamp(36px, 4vw, 52px);
 	padding: 52px max(clamp(24px, 7vw, 88px), calc((100% - 1120px) / 2)) 0;
 	text-align: center;
 }
@@ -20,58 +20,80 @@
 	line-height: 1;
 }
 
-/* ── Tabs ── */
+/* ── Tabs: Capriola labels on a thin teal line, coral bar marks the active tab ── */
 .people-tabs {
-	display: inline-flex;
-	gap: 4px;
-	padding: 4px;
-	background: #E3ECE4;
-	border-radius: 999px;
+	display: flex;
+	justify-content: center;
+	gap: clamp(28px, 6vw, 64px);
+	width: min(100%, 560px);
+	border-bottom: 1px solid rgba(0, 120, 110, 0.2);
 }
 
 .people-tab {
+	position: relative;
 	min-height: 44px;
-	padding: 0 24px;
+	padding: 8px 4px 16px;
 	border: none;
-	border-radius: 999px;
-	background: transparent;
-	color: #2f4f49;
-	font-family: 'Source Sans 3', sans-serif;
-	font-size: 1rem;
-	font-weight: 700;
+	background: none;
+	/* Charcoal 10:1 on white */
+	color: #444445;
+	font-family: 'Capriola', sans-serif;
+	font-size: clamp(1.1rem, 2vw, 1.3rem);
+	font-weight: 400;
 	cursor: pointer;
-	transition: background 160ms ease, color 160ms ease;
+	transition: color 160ms ease;
+}
+
+.people-tab::after {
+	content: '';
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: -1px;
+	height: 4px;
+	border-radius: 2px;
+	background: #f0564b;
+	transform: scaleX(0);
+	transition: transform 200ms ease;
 }
 
 .people-tab:hover {
-	background: rgba(0, 120, 110, 0.12);
+	color: #00786e;
 }
 
+.people-tab:hover::after {
+	transform: scaleX(0.35);
+}
+
+/* Teal 5.4:1 on white */
 .people-tab-active,
 .people-tab-active:hover {
-	background: #00786e;
-	color: #ffffff;
+	color: #00786e;
+}
+
+.people-tab-active::after,
+.people-tab-active:hover::after {
+	transform: scaleX(1);
 }
 
 .people-tab:focus-visible {
-	outline: 2px solid #f0564b;
-	outline-offset: 2px;
+	outline: 2px solid #00786e;
+	outline-offset: 4px;
+	border-radius: 4px;
 }
 
 @media (max-width: 480px) {
-	.people-tabs {
-		width: 100%;
-	}
-
 	.people-tab {
 		flex: 1;
-		padding: 0 12px;
-		font-size: 0.95rem;
+		padding-left: 0;
+		padding-right: 0;
 	}
 }
 
+
 @media (prefers-reduced-motion: reduce) {
-	.people-tab {
+	.people-tab,
+	.people-tab::after {
 		transition: none;
 	}
 }

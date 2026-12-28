@@ -1,6 +1,6 @@
 .contact-page {
   padding: 88px max(clamp(24px, 7vw, 88px), calc((100% - 1120px) / 2));
-  background: #FAEDE2;
+  background: #ffffff;
 }
 
 .contact-panel {
@@ -68,6 +68,8 @@
   padding: clamp(28px, 4vw, 40px);
   border-radius: 16px;
   background: #ffffff;
+  /* White form on a white page: a faint teal border keeps its edge visible */
+  border: 1px solid rgba(0, 120, 110, 0.2);
 }
 
 .contact-form-row {

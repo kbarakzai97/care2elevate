@@ -7,13 +7,16 @@ export default function Footer() {
     return (
     <footer className="footer">
         <div className="footer-container">
-            <Link
-                className="footer-logo-link"
-                to="/"
-                onClick={() => window.scrollTo({ top: 0, behavior: 'auto' })}
-            >
-                <img className="footer-logo" src={logo} alt="Care2Elevate Logo" />
-            </Link>
+            <div className="footer-brand">
+                <Link
+                    className="footer-logo-link"
+                    to="/"
+                    onClick={() => window.scrollTo({ top: 0, behavior: 'auto' })}
+                >
+                    <img className="footer-logo" src={logo} alt="Care2Elevate Logo" />
+                </Link>
+                <p className="footer-tagline">Restore your Karamah</p>
+            </div>
             <nav aria-label="Footer">
                 <ul className="footer-list">
                     <li><Link to="/our-story">{"About"}</Link></li>

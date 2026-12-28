@@ -17,9 +17,29 @@
 	line-height: 1;
 }
 
+/* Decorative coral accent bar, shared by the page title and section headings */
+.os-hero-title::after,
+.os-chapter-heading::before,
+.os-vision-heading::after {
+	content: '';
+	display: block;
+	width: 48px;
+	height: 4px;
+	border-radius: 2px;
+	background: #f0564b;
+}
+
+.os-hero-title::after,
+.os-vision-heading::after {
+	margin: 18px auto 0;
+}
+
+.os-chapter-heading::before {
+	margin-bottom: 16px;
+}
+
 /* ── Lead band ── */
 .os-lead {
-	background: #FBF8F3;
 	padding: 52px max(clamp(24px, 7vw, 88px), calc((100% - 1120px) / 2));
 	display: flex;
 	flex-direction: column;
@@ -41,7 +61,8 @@
 .os-milestones {
 	display: grid;
 	grid-template-columns: repeat(4, 1fr);
-	background: #1f3830;
+	/* Brand light green: coral years pass 3:1 as large text (3.1:1) */
+	background: #eef5e0;
 	padding: 48px max(clamp(24px, 7vw, 88px), calc((100% - 1120px) / 2));
 	gap: 0;
 }
@@ -51,7 +72,7 @@
 	flex-direction: column;
 	gap: 6px;
 	padding: 0 24px;
-	border-left: 1px solid rgba(255, 255, 255, .12);
+	border-left: 1px solid rgba(0, 120, 110, .2);
 	text-align: center;
 }
 
@@ -68,7 +89,8 @@
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(1.5rem, 2.5vw, 2.2rem);
 	font-weight: 400;
-	color: #ffffff;
+	/* Coral passes 3:1 on light green only because the year is large text (min 24px) */
+	color: #f0564b;
 	line-height: 1;
 }
 
@@ -77,7 +99,7 @@
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(.82rem, 1.3vw, .95rem);
 	font-weight: 400;
-	color: rgba(255, 255, 255, .65);
+	color: #00786e;
 	line-height: 1.3;
 }
 
@@ -86,7 +108,7 @@
 	font-family: 'Source Sans 3', sans-serif;
 	font-size: .8rem;
 	line-height: 1.6;
-	color: rgba(255, 255, 255, .85);
+	color: #444445;
 }
 
 /* ── Wide community photo ── */
@@ -138,19 +160,56 @@
 	margin-bottom: 0;
 }
 
-.os-chapter-photo img {
-	display: block;
+/* Overlapping circle pair: large photo with a smaller one over its lower corner */
+.os-chapter-photo {
+	position: relative;
 	width: 100%;
-	aspect-ratio: 4 / 5;
+	max-width: 480px;
+	margin: 0 auto;
+	aspect-ratio: 1 / 1;
+}
+
+.os-collage-large,
+.os-collage-small {
+	position: absolute;
+	display: block;
+	aspect-ratio: 1 / 1;
+	border-radius: 50%;
 	object-fit: cover;
 	object-position: center top;
-	border-radius: 16px;
+}
+
+.os-collage-large {
+	top: 0;
+	right: 0;
+	z-index: 1;
+	width: 78%;
+	box-shadow: 0 30px 50px rgba(17, 17, 17, 0.18);
+}
+
+.os-collage-small {
+	bottom: 0;
+	left: 0;
+	z-index: 2;
+	width: 44%;
+	border: 8px solid #ffffff;
+	box-shadow: 0 20px 40px rgba(17, 17, 17, 0.18);
+}
+
+/* Photo-first chapters mirror the pair so the small circle sits toward the text */
+.os-chapter--photo-first .os-collage-large {
+	right: auto;
+	left: 0;
+}
+
+.os-chapter--photo-first .os-collage-small {
+	left: auto;
+	right: 0;
 }
 
 /* ── Vision ── */
 .os-vision {
 	padding: 72px max(clamp(24px, 7vw, 88px), calc((100% - 1120px) / 2)) 96px;
-	background: #FBF8F3;
 	text-align: center;
 }
 
@@ -213,8 +272,8 @@
 		order: 0;
 	}
 
-	.os-chapter-photo img {
-		aspect-ratio: 16 / 9;
+	.os-chapter-photo {
+		max-width: 360px;
 	}
 
 	.os-vision-body {

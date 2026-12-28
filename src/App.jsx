@@ -93,8 +93,9 @@ function App() {
           <Route path="/contact" element={<ContactUs />} />
           <Route path="*" element={<HomePage />} />
         </Routes>
+        {/* Inside Suspense so the footer appears with the page, not under the loading spinner (avoids layout shift) */}
+        <Footer />
       </Suspense>
-      <Footer />
       <WhatsAppFAB />
     </BrowserRouter>
   )

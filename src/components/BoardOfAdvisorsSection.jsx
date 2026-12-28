@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
-import safiKaskasImage from '../assets/Dr.Safi.png'
+import safiKaskasImage from '../assets/Dr.Safi.webp'
 import mariamAzimiImage from '../assets/mariam.webp'
-import basemHassanImage from '../assets/bassemhassan.png'
-import emanKaskasImage from '../assets/eman.png'
+import basemHassanImage from '../assets/bassemhassan.webp'
+import emanKaskasImage from '../assets/eman.webp'
 import './board-of-advisors-section.css'
 
 const founder = {
@@ -25,6 +25,7 @@ const advisors = [
   {
     key: 'safi-kaskas',
     name: 'Dr. Safi Kaskas',
+    role: 'Adviser',
     initials: 'SK',
     accent: '#00786e',
     bg: '#E3ECE4',
@@ -92,9 +93,9 @@ const advisors = [
   }
 ]
 
-// Dr. Safi is featured at the top; the founder leads the grid below
-const [featured, ...otherAdvisors] = advisors
-const teamMembers = [founder, ...otherAdvisors]
+// Dr. Safi Kaskas leads the list, followed by the founder and the other advisors
+const [safi, ...otherAdvisors] = advisors
+const teamMembers = [safi, founder, ...otherAdvisors]
 
 export default function BoardOfAdvisorsSection({ id = 'board-of-advisors' }) {
   const [selectedAdvisor, setSelectedAdvisor] = useState(null)
@@ -120,35 +121,15 @@ export default function BoardOfAdvisorsSection({ id = 'board-of-advisors' }) {
   return (
     <section id={id} className="wwa-page">
 
-      {/* Featured card */}
-      <article className="wwa-featured">
-        <div className="wwa-featured-img">
-          <img src={featured.imageSrc} alt={`Portrait of ${featured.name}`} loading="lazy" />
-        </div>
-        <div className="wwa-featured-content">
-          <span className="wwa-featured-eyebrow">✦ Board of Advisors</span>
-          <h2 className="wwa-featured-name">{featured.name}</h2>
-          <p className="wwa-featured-excerpt">{featured.excerpt}</p>
-          <button
-            type="button"
-            className="wwa-featured-btn"
-            onClick={() => setSelectedAdvisor(featured)}
-            aria-haspopup="dialog"
-          >
-            Read full bio<span className="visually-hidden"> of {featured.name}</span> <span aria-hidden="true">→</span>
-          </button>
-        </div>
-      </article>
-
       {/* Founder + board of advisors grid */}
       <div className="wwa-team">
-        <p className="wwa-team-label">Founder &amp; Board of Advisors</p>
+        <h2 className="wwa-team-label">Founder &amp; Board of Advisors</h2>
         <div className="wwa-team-grid">
           {teamMembers.map((advisor) => (
             <article key={advisor.key} className="wwa-team-card">
               <div className="wwa-team-photo">
                 {advisor.imageSrc ? (
-                  <img src={advisor.imageSrc} alt={`Portrait of ${advisor.name}`} loading="lazy" />
+                  <img src={advisor.imageSrc} alt={`Portrait of ${advisor.name}`} width="140" height="140" loading="lazy" />
                 ) : (
                   <div
                     className="wwa-team-avatar"
@@ -194,6 +175,8 @@ export default function BoardOfAdvisorsSection({ id = 'board-of-advisors' }) {
                   className="board-dialog-photo"
                   src={selectedAdvisor.imageSrc}
                   alt={`Portrait of ${selectedAdvisor.name}`}
+                  width="140"
+                  height="140"
                   loading="lazy"
                 />
               ) : (

@@ -124,7 +124,7 @@
 
 .nav-dropdown-menu a:hover,
 .nav-dropdown-menu a:focus-visible {
-    background: #FBE1D8;
+    background: #FAECE1;
     color: #00786e;
 }
 
@@ -305,7 +305,7 @@
 
     .nav-mobile-link {
         display: block;
-        padding: 12px 4px;
+        padding: 12px 12px;
         border-bottom: 1px solid rgba(240, 86, 75, 0.2);
         color: #00786e;
         font-size: 18px;
@@ -313,9 +313,12 @@
         text-decoration: none;
     }
 
+    /* Menu is header-colored, so the highlight is white with the same coral bar as the desktop dropdown */
     .nav-mobile-link:hover,
     .nav-mobile-link:focus-visible {
         color: #00786e;
+        background: #ffffff;
+        box-shadow: inset 4px 0 0 #f0564b;
     }
 
     /* Long menus scroll instead of running off short screens */
@@ -327,7 +330,7 @@
 
     .nav-mobile-group-label {
         display: block;
-        padding: 12px 4px 4px;
+        padding: 12px 12px 4px;
         color: #00786e;
         font-size: 13px;
         font-weight: 700;
@@ -342,7 +345,7 @@
     }
 
     .nav-mobile-sublink {
-        padding-left: 16px;
+        padding-left: 24px;
         font-size: 17px;
         font-weight: 500;
     }

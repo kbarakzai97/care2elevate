@@ -51,7 +51,7 @@ export default function ActivitiesSection() {
         {/* Featured: Quran Studies — full width top row */}
         <article className="act-featured">
           <div className="act-featured-img">
-            <img src={quranImg} alt="Open Quran on a wooden stand" loading="lazy" />
+            <img src={quranImg} alt="Open Quran on a wooden stand" width="800" height="533" loading="lazy" />
             <span className="act-featured-badge">Weekly · Virtual</span>
           </div>
           <div className="act-featured-content">

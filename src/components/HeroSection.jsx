@@ -9,7 +9,7 @@ export default function HeroSection({
   description = 'Care2Elevate guides divorced Muslim women through a compassionate online program, rooted in Islamic teachings that helps them process grief, restore their karamah and sakinah, and step forward with clarity.',
   ctaLabel = 'Begin Your Journey',
   ctaTo = '/resources',
-  secondaryCtaLabel = 'Contact US',
+  secondaryCtaLabel = 'Contact Us',
   secondaryCtaTo = BOOK_CALL_PATH,
   backgroundSrc = heroBackground
 }) {

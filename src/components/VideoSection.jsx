@@ -15,7 +15,6 @@ export default function VideoSection() {
 
   return (
     <section className="video-section">
-      <div className="video-section-circle-accent" aria-hidden="true" />
       <div className="video-section-header" data-reveal="left">
         <h2 className="video-section-title">Understanding the Stages of Your Healing Journey</h2>
         <p className="video-section-description">

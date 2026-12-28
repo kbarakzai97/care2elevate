@@ -1,0 +1,70 @@
+/* Brand book campaign graphics, rebuilt as accessible sections */
+
+/* ── Community of belonging: light green with clasped hands and a coral arc ── */
+.brand-belonging {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	align-items: center;
+	gap: 32px;
+	padding: 64px max(clamp(24px, 7vw, 88px), calc((100% - 1120px) / 2)) 0;
+	overflow: hidden;
+	background: #eef5e0;
+}
+
+/* Teal 4.8:1, coral 3.1:1 (large text only) on light green */
+.brand-belonging-text {
+	margin: 0 0 64px;
+	font-family: 'Capriola', sans-serif;
+	font-size: clamp(2.2rem, 5vw, 3.6rem);
+	line-height: 1.1;
+	color: #00786e;
+}
+
+.brand-belonging-text span {
+	display: block;
+	color: #f0564b;
+}
+
+.brand-belonging-media {
+	position: relative;
+	align-self: end;
+	width: 100%;
+	max-width: 520px;
+	justify-self: center;
+}
+
+.brand-belonging-arc {
+	position: absolute;
+	left: 50%;
+	bottom: -40%;
+	width: 90%;
+	aspect-ratio: 1 / 1;
+	border: clamp(14px, 1.8vw, 22px) solid #f0564b;
+	border-top-color: transparent;
+	border-left-color: transparent;
+	border-radius: 50%;
+	transform: translateX(-50%) rotate(-45deg);
+	pointer-events: none;
+}
+
+.brand-belonging-media img {
+	position: relative;
+	z-index: 1;
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+@media (max-width: 760px) {
+
+	.brand-belonging {
+		grid-template-columns: 1fr;
+		gap: 8px;
+		padding-top: 48px;
+		text-align: center;
+	}
+
+	.brand-belonging-text {
+		margin-bottom: 0;
+	}
+}

@@ -1,7 +1,7 @@
 import friendsTalkingImage from '../assets/islamic-women-friends-talking-having-fun.webp'
-import kayakingImage from '../assets/activity2.jpg'
-import quranCircleImage from '../assets/activity3.jpg'
-import trailHikeImage from '../assets/outdooractivity.jpg'
+import kayakingImage from '../assets/activity2.webp'
+import quranCircleImage from '../assets/activity3.webp'
+import trailHikeImage from '../assets/outdooractivity.webp'
 import './mission-section.css'
 
 const pillars = [
@@ -103,6 +103,8 @@ export default function MissionSection({
           <img
             src={friendsTalkingImage}
             alt="Three Muslim women laughing and talking together outdoors"
+            width="1200"
+            height="748"
             loading="lazy"
           />
         </div>

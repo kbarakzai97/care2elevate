@@ -17,6 +17,16 @@
 	line-height: 1;
 }
 
+.goals-hero-title::after {
+	content: '';
+	display: block;
+	width: 48px;
+	height: 4px;
+	margin: 18px auto 0;
+	border-radius: 2px;
+	background: #f0564b;
+}
+
 /* ── Core goals — dark green band ── */
 .goals-core {
 	background: #00786e;
@@ -34,17 +44,6 @@
 .goals-core-item:first-child {
 	border-left: none;
 	padding-left: 0;
-}
-
-.goals-core-eyebrow {
-	display: block;
-	font-family: 'Source Sans 3', sans-serif;
-	font-size: .65rem;
-	font-weight: 700;
-	letter-spacing: .12em;
-	text-transform: uppercase;
-	color: #ffffff;
-	margin-bottom: 14px;
 }
 
 .goals-core-title {
@@ -83,14 +82,7 @@
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(1.5rem, 2.5vw, 2rem);
 	font-weight: 400;
-	color: #2a2a2a;
-}
-
-.goals-strat-count {
-	font-family: 'Source Sans 3', sans-serif;
-	font-size: .8rem;
-	color: #555;
-	letter-spacing: .06em;
+	color: #444445;
 }
 
 .goals-strat-list {
@@ -103,31 +95,21 @@
 	grid-template-columns: 180px 1fr;
 	gap: 40px;
 	padding: 36px 0;
-	border-bottom: 1px solid #E3ECE4;
+	border-bottom: 1px solid #eef5e0;
 	align-items: start;
 }
 
 .goals-strat-item:first-child {
-	border-top: 1px solid #E3ECE4;
+	border-top: 1px solid #eef5e0;
 }
 
 .goals-strat-num {
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(2.5rem, 4vw, 3.5rem);
 	font-weight: 400;
-	color: #00786e;
+	/* Coral passes 3:1 here because the numbers are large text (min 32px) */
+	color: #f0564b;
 	line-height: 1;
-}
-
-.goals-strat-tag {
-	display: block;
-	font-family: 'Source Sans 3', sans-serif;
-	font-size: .65rem;
-	font-weight: 700;
-	letter-spacing: .1em;
-	text-transform: uppercase;
-	color: #00786e;
-	margin-bottom: 6px;
 }
 
 .goals-strat-title {
@@ -143,7 +125,7 @@
 	font-family: 'Source Sans 3', sans-serif;
 	font-size: .93rem;
 	line-height: 1.75;
-	color: #555;
+	color: #444445;
 	margin: 0;
 }
 

@@ -2,8 +2,12 @@ import communityGatheringImage from '../assets/community-gathering-landscape.jpe
 import circleOfSistersImage from '../assets/0eef6ebe-c61d-4729-baff-7635ac5156e7.jpeg'
 import friendsTalkingImage from '../assets/mask-group-5-sharp.webp'
 import travelingTogetherImage from '../assets/lauren-1-sharp.jpeg'
+import sistersGatheringImage from '../assets/activity-breakfast.webp'
+import quranCircleImage from '../assets/activity3.webp'
+import kayakingImage from '../assets/activity2.webp'
 import './our-story-section.css'
 import ContactCtaSection from './ContactCtaSection'
+import { BelongingBanner } from './BrandBanners'
 import { DONATE_URL, REGISTER_URL } from '../constants/links'
 
 const milestones = [
@@ -81,8 +85,15 @@ export default function OurStorySection({ id = 'our-story' }) {
         </div>
         <div className="os-chapter-photo">
           <img
+            className="os-collage-large"
             src={circleOfSistersImage}
             alt="Founding circle of sisters who started Care2Elevate"
+            loading="lazy"
+          />
+          <img
+            className="os-collage-small"
+            src={sistersGatheringImage}
+            alt="Sisters gathered around a long table sharing a meal together"
             loading="lazy"
           />
         </div>
@@ -92,8 +103,15 @@ export default function OurStorySection({ id = 'our-story' }) {
       <article className="os-chapter os-chapter--photo-first">
         <div className="os-chapter-photo">
           <img
+            className="os-collage-large"
             src={friendsTalkingImage}
             alt="Care2Elevate gathering and workshop session"
+            loading="lazy"
+          />
+          <img
+            className="os-collage-small"
+            src={quranCircleImage}
+            alt="Women seated on a masjid carpet reading the Quran together"
             loading="lazy"
           />
         </div>
@@ -124,8 +142,15 @@ export default function OurStorySection({ id = 'our-story' }) {
         </div>
         <div className="os-chapter-photo">
           <img
+            className="os-collage-large"
             src={travelingTogetherImage}
             alt="Circle of sisters supporting one another"
+            loading="lazy"
+          />
+          <img
+            className="os-collage-small"
+            src={kayakingImage}
+            alt="Sisters paddling kayaks together along a tree-lined river"
             loading="lazy"
           />
         </div>
@@ -157,6 +182,8 @@ export default function OurStorySection({ id = 'our-story' }) {
         </div>
       </div>
 
+      <BelongingBanner />
+
       <ContactCtaSection
         headingId="our-story-cta-title"
         title="Be Part of the Next Chapter"
@@ -166,7 +193,7 @@ export default function OurStorySection({ id = 'our-story' }) {
           { label: 'Support Our Mission', to: DONATE_URL, variant: 'outline' }
         ]}
         reveal={false}
-        tone="coral"
+        tone="teal"
       />
 
     </main>

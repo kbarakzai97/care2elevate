@@ -24,26 +24,30 @@
 	background: #00786e;
 	overflow: hidden;
 	display: grid;
-	grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+	/* Narrow photo column so the text starts further left */
+	grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
 }
 
 .nb-featured-img {
-	position: relative;
-	min-height: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 40px clamp(24px, 3vw, 48px);
 }
-/* Absolutely positioned so the photo fills the column without stretching the card */
+/* Circular photo centered in the column */
 .nb-featured-img img {
-	position: absolute;
-	inset: 0;
 	width: 100%;
-	height: 100%;
+	max-width: 380px;
+	aspect-ratio: 1 / 1;
 	object-fit: cover;
 	object-position: center top;
+	border-radius: 50%;
+	border: 6px solid rgba(255, 255, 255, 0.9);
 	display: block;
 }
 
 .nb-featured-content {
-	padding: 40px clamp(32px, 4vw, 56px);
+	padding: 40px clamp(32px, 4vw, 56px) 40px clamp(16px, 2vw, 32px);
 	display: flex;
 	flex-direction: column;
 	gap: 12px;
@@ -100,7 +104,8 @@
 	width: 18px;
 	height: 18px;
 	margin-top: 2px;
-	fill: #faaa35;
+	/* Plain white checkmark, no circle */
+	fill: none;
 }
 
 /* ── Truths + portrait split ── */
@@ -151,20 +156,19 @@
 .nb-portrait {
 	display: block;
 	width: 100%;
-	aspect-ratio: 3 / 4;
+	aspect-ratio: 1 / 1;
 	object-fit: cover;
 	object-position: center top;
-	border-radius: 16px;
+	border-radius: 50%;
 }
 
-/* Group photo: portrait frame matching the photo's 3:4 shape */
+/* Group photo: circular frame */
 .nb-split-group {
 	grid-template-columns: minmax(0, 1fr) 420px;
 	align-items: center;
 }
 
 .nb-portrait-group {
-	aspect-ratio: 3 / 4;
 	object-position: center;
 }
 
@@ -175,8 +179,11 @@
 	}
 
 	.nb-featured-img {
-		min-height: 0;
-		aspect-ratio: 16 / 9;
+		padding: 40px var(--nb-gutter) 0;
+	}
+
+	.nb-featured-img img {
+		max-width: 300px;
 	}
 
 	.nb-featured-content {
@@ -189,12 +196,8 @@
 	}
 
 	.nb-portrait {
-		max-width: 420px;
-		aspect-ratio: 16 / 9;
-	}
-
-	.nb-portrait-group {
-		aspect-ratio: 3 / 4;
+		max-width: 360px;
+		margin: 0 auto;
 	}
 }
 

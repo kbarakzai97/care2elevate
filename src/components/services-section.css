@@ -1,5 +1,5 @@
 .services-section {
-	padding: 80px max(clamp(24px, 7vw, 88px), calc((100% - 1120px) / 2));
+	padding: 80px max(clamp(24px, 4vw, 56px), calc((100% - 1360px) / 2));
 	background: #ffffff;
 }
 

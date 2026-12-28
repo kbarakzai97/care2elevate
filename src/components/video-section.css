@@ -9,42 +9,6 @@
   overflow: hidden;
 }
 
-.video-section::before {
-  content: '';
-  position: absolute;
-  top: -120px;
-  right: -100px;
-  width: 420px;
-  height: 420px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.05);
-  pointer-events: none;
-}
-
-.video-section::after {
-  content: '';
-  position: absolute;
-  bottom: -160px;
-  left: -80px;
-  width: 500px;
-  height: 500px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.04);
-  pointer-events: none;
-}
-
-.video-section-circle-accent {
-  position: absolute;
-  top: 50%;
-  left: 38%;
-  transform: translate(-50%, -50%);
-  width: 240px;
-  height: 240px;
-  border-radius: 50%;
-  border: 1.5px solid rgba(255, 255, 255, 0.08);
-  pointer-events: none;
-}
-
 .video-section-header {
   display: flex;
   flex-direction: column;

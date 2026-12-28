@@ -5,7 +5,7 @@ const SITE_NAME = 'Care2Elevate'
 
 // Browser-tab title for each page; screen readers read this when a page opens
 const pageTitles = {
-  '/': `${SITE_NAME} | Faith-Rooted Divorce Recovery for Muslim Women`,
+  '/': `${SITE_NAME} | Restore your Karamah`,
   '/resources': `Resources | ${SITE_NAME}`,
   '/our-story': `Our Story | ${SITE_NAME}`,
   '/mission': `Mission & Goals | ${SITE_NAME}`,

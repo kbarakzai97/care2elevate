@@ -12,7 +12,7 @@ const defaultPoints = [
 
 const defaultStats = [
   { key: 'years', value: '10+', label: 'Years' },
-  { key: 'clients', value: '500+', label: 'Clients' },
+  { key: 'clients', value: '50+', label: 'Clients' },
   { key: 'events', value: '100+', label: 'Events' },
   { key: 'volunteers', value: '50+', label: 'Volunteers' }
 ]
@@ -47,8 +47,8 @@ export default function WhyChooseUsSection({
             {points.map((point) => (
               <li key={point} className="why-choose-us-point">
                 <span className="why-choose-us-check" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="14" height="14">
-                    <path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+                  <svg viewBox="0 0 24 24" width="20" height="20">
+                    <path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                 </span>
                 {point}

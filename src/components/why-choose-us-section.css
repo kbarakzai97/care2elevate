@@ -99,11 +99,10 @@
 	flex: none;
 	align-items: center;
 	justify-content: center;
+	/* Plain white checkmark, no circle */
 	width: 22px;
 	height: 22px;
-	border-radius: 50%;
-	background: #faaa35;
-	color: #2f4f49;
+	color: #ffffff;
 }
 
 .why-choose-us-stats {
@@ -171,13 +170,15 @@
 	z-index: 1;
 	align-self: flex-start;
 	margin-top: 32px;
-	background: #ffffff;
-	color: #00786e;
+	/* Brand Warm Gold with dark text, matching the Donate button */
+	background: #faaa35;
+	border-color: #faaa35;
+	color: #20231f;
 }
 
 .why-choose-us-cta:hover,
 .why-choose-us-cta:focus-visible {
-	background: transparent;
-	color: #ffffff;
-	border-color: #ffffff;
+	background: #e8961f;
+	border-color: #e8961f;
+	color: #20231f;
 }
