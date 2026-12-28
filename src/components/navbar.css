@@ -194,11 +194,6 @@
         gap: 8px;
     }
 
-    .nav-logo {
-        width: 110px;
-        height: 62px;
-    }
-
     .nav-links {
         gap: 5px;
         font-size: 12px;
@@ -226,6 +221,12 @@
     .nav-main,
     .nav-links {
         display: none;
+    }
+
+    /* Only the logo and menu button share the bar here, so the logo can be larger */
+    .nav-logo {
+        width: 220px;
+        height: 62px;
     }
 
     .nav-hamburger {
