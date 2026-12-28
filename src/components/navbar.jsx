@@ -20,9 +20,18 @@ const mainLinks = [
 export default function Navbar() {
     const [isAboutOpen, setIsAboutOpen] = useState(false)
 
-    const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
+    // The mobile menu remembers the page it was opened on, so it reads as closed
+    // as soon as the route changes, with no effect needed to reset it
+    const [mobileMenuPath, setMobileMenuPath] = useState(null)
     const headerRef = useRef(null)
     const location = useLocation()
+    // Forget the remembered page once the route moves on, so returning to it
+    // (e.g. with the browser's Forward button) doesn't reopen the menu.
+    // Adjusting state during render is React's recommended alternative to an effect here.
+    if (mobileMenuPath !== null && mobileMenuPath !== location.pathname) {
+        setMobileMenuPath(null)
+    }
+    const isMobileMenuOpen = mobileMenuPath === location.pathname
 
     const aboutTriggerRef = useRef(null)
     const closeAboutDropdown = () => setIsAboutOpen(false)
@@ -38,23 +47,19 @@ export default function Navbar() {
     const handleAboutBlur = (event) => {
         if (!event.currentTarget.contains(event.relatedTarget)) setIsAboutOpen(false)
     }
-    const closeMobileMenu = () => setIsMobileMenuOpen(false)
-
-    // Close the mobile menu whenever the route changes
-    useEffect(() => {
-        setIsMobileMenuOpen(false)
-    }, [location.pathname])
+    const closeMobileMenu = () => setMobileMenuPath(null)
+    const toggleMobileMenu = () => setMobileMenuPath(isMobileMenuOpen ? null : location.pathname)
 
     // Close the mobile menu on Escape or a tap outside the header
     useEffect(() => {
         if (!isMobileMenuOpen) return
 
         const handleKeyDown = (event) => {
-            if (event.key === 'Escape') setIsMobileMenuOpen(false)
+            if (event.key === 'Escape') setMobileMenuPath(null)
         }
         const handlePointerDown = (event) => {
             if (headerRef.current && !headerRef.current.contains(event.target)) {
-                setIsMobileMenuOpen(false)
+                setMobileMenuPath(null)
             }
         }
 
@@ -118,7 +123,7 @@ export default function Navbar() {
         aria-label={isMobileMenuOpen ? 'Close menu' : 'Open menu'}
         aria-expanded={isMobileMenuOpen}
         aria-controls="mobile-nav-menu"
-        onClick={() => setIsMobileMenuOpen((open) => !open)}
+        onClick={toggleMobileMenu}
       >
         <span className="nav-hamburger-bar" />
         <span className="nav-hamburger-bar" />
