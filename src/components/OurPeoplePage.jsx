@@ -88,7 +88,7 @@ export default function OurPeoplePage() {
           { label: 'Book a Call', to: BOOK_CALL_PATH, variant: 'outline' }
         ]}
         reveal={false}
-        tone="coral"
+        tone="teal"
       />
     </main>
   )

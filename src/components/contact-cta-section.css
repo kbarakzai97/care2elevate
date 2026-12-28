@@ -72,31 +72,67 @@
 
 .contact-cta-section-coral .contact-cta-title,
 .contact-cta-section-coral .contact-cta-text {
-	color: #ffffff;
+	color: #20231f;
 }
 
 .contact-cta-section-coral .contact-cta-button.home-cta-primary {
 	background: #ffffff;
-	color: #f0564b;
+	color: #00786e;
 	border-color: #ffffff;
 }
 
 .contact-cta-section-coral .contact-cta-button.home-cta-primary:hover,
 .contact-cta-section-coral .contact-cta-button.home-cta-primary:focus-visible {
 	background: transparent;
-	color: #ffffff;
-	border-color: #ffffff;
+	color: #20231f;
+	border-color: #20231f;
 }
 
 .contact-cta-section-coral .contact-cta-button-outline {
-	color: #ffffff;
-	border-color: #ffffff;
+	color: #20231f;
+	border-color: #20231f;
 }
 
 .contact-cta-section-coral .contact-cta-button-outline:hover,
 .contact-cta-section-coral .contact-cta-button-outline:focus-visible {
 	background: #ffffff;
-	color: #f0564b;
+	color: #00786e;
+	border-color: #ffffff;
+}
+
+/* ── Teal variant: white text on teal (5.4:1) ── */
+.contact-cta-section-teal {
+	background: #00786e;
+}
+
+.contact-cta-section-teal .contact-cta-title,
+.contact-cta-section-teal .contact-cta-text {
+	color: #ffffff;
+}
+
+.contact-cta-section-teal .contact-cta-button.home-cta-primary {
+	background: #ffffff;
+	color: #00786e;
+	border-color: #ffffff;
+}
+
+.contact-cta-section-teal .contact-cta-button.home-cta-primary:hover,
+.contact-cta-section-teal .contact-cta-button.home-cta-primary:focus-visible {
+	background: transparent;
+	color: #ffffff;
+	border-color: #ffffff;
+}
+
+.contact-cta-section-teal .contact-cta-button-outline {
+	color: #ffffff;
+	border-color: #ffffff;
+}
+
+.contact-cta-section-teal .contact-cta-button-outline:hover,
+.contact-cta-section-teal .contact-cta-button-outline:focus-visible {
+	background: #ffffff;
+	color: #00786e;
+	border-color: #ffffff;
 }
 
 @media (max-width: 760px) {

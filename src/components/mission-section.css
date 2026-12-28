@@ -243,7 +243,7 @@
 	font-size: clamp(1.2rem, 2.2vw, 1.5rem);
 	font-style: italic;
 	line-height: 1.5;
-	color: #00786e;
+	color: #2f4f49;
 }
 
 .mission-verse cite {
@@ -254,7 +254,7 @@
 	font-weight: 700;
 	font-style: normal;
 	letter-spacing: .06em;
-	color: #00786e;
+	color: #2f4f49;
 }
 
 /* ── Explore topics ── */
@@ -356,7 +356,7 @@
 }
 
 .mission-closing-panel {
-	background: rgba(255, 255, 255, .1);
+	background: rgba(255, 255, 255, .06);
 	border: 1px solid rgba(255, 255, 255, .16);
 	border-radius: 22px;
 	padding: 36px 36px 32px;
@@ -399,7 +399,7 @@
 	font-size: 1rem;
 	font-style: italic;
 	line-height: 1.6;
-	color: #FBE1D8;
+	color: #ffffff;
 }
 
 /* ── Responsive ── */

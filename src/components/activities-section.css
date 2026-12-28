@@ -78,7 +78,7 @@
 	align-items: center;
 	gap: 4px;
 	background: #E3ECE4;
-	color: #00786e;
+	color: #2f4f49;
 	font-size: 0.72rem;
 	font-weight: 700;
 	letter-spacing: 0.08em;
@@ -144,8 +144,7 @@
 
 .act-schedule-time {
 	font-size: 0.8rem;
-	color: #444445;
-	opacity: 0.55;
+	color: #555;
 	white-space: nowrap;
 }
 

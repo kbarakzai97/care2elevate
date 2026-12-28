@@ -14,12 +14,12 @@ export default function ContactCtaSection({
   actions = defaultActions,
   // Scroll-reveal animation only runs on the home page
   reveal = true,
-  // 'light' (beige) or 'coral'
+  // 'light' (beige), 'coral' or 'teal'
   tone = 'light'
 }) {
   return (
     <section
-      className={`contact-cta-section${tone === 'coral' ? ' contact-cta-section-coral' : ''}`}
+      className={`contact-cta-section${tone !== 'light' ? ` contact-cta-section-${tone}` : ''}`}
       aria-labelledby={headingId}
     >
       <div className="contact-cta-inner" data-reveal={reveal ? 'up' : undefined}>

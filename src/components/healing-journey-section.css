@@ -10,7 +10,8 @@
 
 .healing-journey-heading h2 {
 	margin: 0;
-	color: #00786e;
+	/* Coral passes 3:1 only as large text (min 1.65rem) */
+	color: #f0564b;
 	font-family: 'Capriola', sans-serif;
 	font-size: clamp(1.65rem, 3vw, 2.5rem);
 	font-weight: 400;
@@ -60,7 +61,7 @@
 	/* span the column plus the grid gap so segments join up */
 	width: calc(100% + 12px);
 	height: 2px;
-	background: #00786e;
+	background: #f0564b;
 	z-index: 0;
 }
 
@@ -77,7 +78,7 @@
 	align-items: center;
 	justify-content: center;
 	border-radius: 50%;
-	background: #00786e;
+	background: #f0564b;
 	color: #fff;
 	font-family: 'Capriola', sans-serif;
 	font-size: 1.3rem;
@@ -88,12 +89,13 @@
 	width: 0;
 	height: 36px;
 	margin-top: 8px;
-	border-left: 2px dashed #00786e;
+	border-left: 2px dashed #f0564b;
 }
 
 .healing-timeline-week {
 	margin: 10px 0 2px;
-	color: #00786e;
+	/* Small text: coral would fail 4.5:1 here */
+	color: #20231f;
 	font-size: 0.78rem;
 	font-weight: 700;
 	letter-spacing: 0.06em;
@@ -114,7 +116,7 @@
 
 .healing-timeline-phase {
 	margin: 0;
-	color: #788780;
+	color: #555;
 	font-size: 0.72rem;
 	font-weight: 700;
 	letter-spacing: 0.08em;

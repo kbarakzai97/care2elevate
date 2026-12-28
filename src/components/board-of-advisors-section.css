@@ -2,7 +2,7 @@
 	background: #ffffff;
 }
 
-/* ── Featured card — circular portrait with soft background circles ── */
+/* ── Featured card — circular portrait on teal ── */
 .wwa-featured {
 	position: relative;
 	width: min(880px, calc(100% - 2 * clamp(24px, 7vw, 88px)));
@@ -15,30 +15,6 @@
 	align-items: center;
 	gap: 48px;
 	padding: 56px;
-}
-
-.wwa-featured::before,
-.wwa-featured::after {
-	content: '';
-	position: absolute;
-	border-radius: 50%;
-	pointer-events: none;
-}
-
-.wwa-featured::before {
-	width: 340px;
-	height: 340px;
-	top: -140px;
-	right: -100px;
-	background: rgba(255, 255, 255, .06);
-}
-
-.wwa-featured::after {
-	width: 200px;
-	height: 200px;
-	bottom: -90px;
-	left: 30%;
-	border: 1px solid rgba(255, 255, 255, .14);
 }
 
 .wwa-featured-img {
@@ -92,14 +68,14 @@
 	font-family: 'Source Sans 3', sans-serif;
 	font-size: .93rem;
 	line-height: 1.72;
-	color: rgba(255, 255, 255, .85);
+	color: rgba(255, 255, 255, .92);
 	max-width: 480px;
 }
 
 .wwa-featured-btn {
 	align-self: flex-start;
 	margin-top: 8px;
-	background: #f0564b;
+	background: #faaa35;
 	color: #20231f;
 	font-family: 'Source Sans 3', sans-serif;
 	font-size: .9rem;
@@ -176,7 +152,7 @@
 	align-items: center;
 	justify-content: center;
 	background: var(--bg, #E3ECE4);
-	color: var(--accent, #00786e);
+	color: #2f4f49;
 	font-family: 'Capriola', sans-serif;
 	font-size: 2.4rem;
 	font-weight: 400;
@@ -228,7 +204,7 @@
 	font-family: 'Source Sans 3', sans-serif;
 	font-size: .83rem;
 	font-weight: 700;
-	color: var(--accent, #00786e);
+	color: #00786e;
 	cursor: pointer;
 	display: inline-flex;
 	align-items: center;
@@ -283,7 +259,7 @@
 	align-items: center;
 	justify-content: center;
 	background: var(--bg, #E3ECE4);
-	color: var(--accent, #00786e);
+	color: #2f4f49;
 	font-family: 'Capriola', sans-serif;
 	font-size: 2.4rem;
 	font-weight: 400;

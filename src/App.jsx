@@ -58,7 +58,7 @@ function HomePage() {
       <WhyChooseUsSection />
       <TestimonialsSection />
       <ContactCtaSection
-        tone="coral"
+        tone="teal"
         description="Stories like these are why we do this work. Have a question or want to learn more about our programs? We'd love to hear from you, or you can help more sisters find support."
         actions={[
           { label: 'Contact Us', to: CONTACT_PATH },
